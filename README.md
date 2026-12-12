@@ -1,5 +1,7 @@
 # A K3 Period for the Density of Sample Skewness at Zero
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25111166-blue.svg)](https://doi.org/10.5281/zenodo.25111166) · Originally published 2026-12-12 ([10.5281/zenodo.25111167](https://doi.org/10.5281/zenodo.25111167))
+
 Tavis Rudd · December 2026
 
 [Manuscript (PDF)](main.pdf) · [Visual companion (PDF)](visual_proof/skewness_visual_proof.pdf) · [TeX source](main.tex) · [Verification guide](verification/README.md)
@@ -53,7 +55,7 @@ AI-assisted material, and assumes responsibility for all content.
 
 ## Citation
 
-Tavis Rudd, *A K3 Period for the Density of Sample Skewness at Zero*, December 2026.
+Tavis Rudd, *A K3 Period for the Density of Sample Skewness at Zero*, December 2026, DOI [10.5281/zenodo.25111166](https://doi.org/10.5281/zenodo.25111166).
 
 ## License
 
