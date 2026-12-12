@@ -1,5 +1,5 @@
 {
-  "content_sha256": "ec3f3aed340fd384e81085140e750513ef7855ee8b35563c1300fef3d45b91fb",
+  "content_sha256": "05f03d04b6137cac922e29e40bc91b9c4c00bc5761869d6f7c3ec4b2b0f908fd",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,7 +44,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "dde309b088df26e010706facd0b0c4aec25ef4c9e87513904d425c75ef262cae",
+      "sha256": "b023876229fcc3018a36acd97c0831e1229ebe066a133f20b63380a15e96db3d",
       "source_blob": null
     },
     {
@@ -219,85 +219,85 @@
       "source_blob": "066cfcd1dced2e8a2a7bed14a7bc419051420a25"
     },
     {
-      "bytes": 133233,
+      "bytes": 136445,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "10e5aa025944b368ce838c9732d9336a1fd8fcfa80038e32838d50f328ecdbcd",
-      "source_blob": "625e0332d30d8b6dadba31b9fd212576e1287b03"
+      "sha256": "a9c008246172ea135821d79338171482ac74065b8088ce8cf73585751c78df01",
+      "source_blob": "133b962732ecd99d5ea5e13d8d021db583ea8c34"
     },
     {
-      "bytes": 286123,
+      "bytes": 298685,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "a8d170951459b3f8c80c68953ecb7c77b34f1a49b6549bb749e29bb998935b93",
-      "source_blob": "c4703675fde670916c548feb30a9c2eebe2d6408"
+      "sha256": "cbbe6e445608b82c582d357f38b624b627d7df9698fb5dc1b6c11fad7070494e",
+      "source_blob": "206d27486237b7019de46a409f46712d403c961e"
     },
     {
-      "bytes": 287738,
+      "bytes": 294562,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "b7416c5274962332691e8a2e3a1ef721de9656ea7f6edf7cb9ae06a1489da084",
-      "source_blob": "6f333fbbb16bd03718cfd3fa012d8842edc8a379"
+      "sha256": "5d565d3c1d6ee58de69d45324883ed5f3024ee1ad3d3e66c9280af337536e160",
+      "source_blob": "9ee8d476f6058559bd82995f7a3e9aafd6356883"
     },
     {
-      "bytes": 295024,
+      "bytes": 306278,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "6d35adfed0a7c203685b751f605de7e83e1453486eced07ad9a69eb9a2abae4b",
-      "source_blob": "7b3e508962681bfebaa117c7b4c23ce8655aa516"
+      "sha256": "729a8f8a5663e2533e4eb143534070036ccc18515b24fd47d93549446c343a30",
+      "source_blob": "3db61b2a8c949652276343910484bf8b439b66f7"
     },
     {
-      "bytes": 250987,
+      "bytes": 260335,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "5ea095cce71847ff4d448e93d3aa9d7d1b90a913bdbae525b23aa8e6cef1c3c4",
-      "source_blob": "9d9d0c26bc67ee1fb7b8426f6062acbe1ff2104c"
+      "sha256": "12b761f938f8959f3a87e17a3818c381cd2c646e329b4ddc4721461a242009ba",
+      "source_blob": "a5a0902ca1acece7810b2878a340b0ea07d9a157"
     },
     {
-      "bytes": 290251,
+      "bytes": 295880,
       "mode": "100644",
       "path": "visual_proof/pages/page-6.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "86b1999b4de736e023ae252f4032895553c94daf8e744e59bfd2fce1d9953052",
-      "source_blob": "a41ad344f58ec101a1abdffc5f9e006aeba1895c"
+      "sha256": "fe7aa0c87b144c3a5bf951aecf646c1109ee0c46c9862a2f7fab79fce253e990",
+      "source_blob": "165c7e3aa8c377de6119677f5993da67f9ad446a"
     },
     {
-      "bytes": 266167,
+      "bytes": 272771,
       "mode": "100644",
       "path": "visual_proof/pages/page-7.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "989670fb589c93270a30d13b95a8d395f46ecadbc41cb600264e220dd5f8efc8",
-      "source_blob": "5c97536adf09c1914665159c33a42a9b66f1371e"
+      "sha256": "2b1daaf9fd91bddde3f4129630359a935ae78ae2a460c704ee7ccfb3aebf4412",
+      "source_blob": "9f6ee3b48186326c87773a69388f0daacc0d5ba9"
     },
     {
-      "bytes": 609323,
+      "bytes": 717006,
       "mode": "100644",
       "path": "visual_proof/skewness_visual_proof.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "399174f3a072b3bba3257e9ae0fc6df9fb7bfec3b57f0c47f23c257c38c5bf4c",
-      "source_blob": "f75f295b96296aad6ad6ca6003d4bd1f0259880e"
+      "sha256": "6a207f8ff95bcc5c8290bdb021eb86e03985396f4205baf8ac716972ca65468b",
+      "source_blob": "dc761b222d430621e3269d9c68607d188301f15b"
     },
     {
-      "bytes": 18197,
+      "bytes": 18905,
       "mode": "100644",
       "path": "visual_proof/skewness_visual_proof.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "8f41251942499133ba4880cdf7b72bbb5cc2a1e698ac54d4c48096c597590f29",
-      "source_blob": "8ae66e4fff456926f2d365196ed9c3b5a4df0237"
+      "sha256": "4cefaa71e16519938fad4d3a5301c09eeaa629561d36341e6bdb1414ab3f6b84",
+      "source_blob": "42c4d10384ece5103c000bb7c7f6b5712afe2a0a"
     }
   ],
   "github": "tavisrudd/skewness-k3",

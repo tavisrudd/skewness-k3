@@ -21,7 +21,15 @@
 \newcommand{\sizeat}[2]{\fontsize{#1}{#2}\selectfont}
 \newcommand{\mono}[1]{{\color{blue}\ttfamily\sizeat{9}{11}#1}}
 \newcommand{\captionline}[1]{\par{\color{secondary}\sizeat{9.5}{11.5}#1\par}}
-\newcommand{\sub}[1]{{\sizeat{16}{18}#1\par}\vspace{6pt}}
+\newcommand{\argumentlabel}[1]{{\color{secondary}\itshape\sizeat{9.5}{11.5}#1}}
+\newsavebox{\panelheading}
+\newcommand{\sub}[2]{%
+ \sbox{\panelheading}{{\sizeat{16}{18}#1}\hspace{6pt}\argumentlabel{#2}}%
+ \ifdim\wd\panelheading>\linewidth
+   \PackageError{visual-proof}{Panel heading and argument label exceed the column}{Shorten the panel heading.}%
+ \fi
+ \noindent\makebox[\linewidth][s]{{\sizeat{16}{18}#1}\hspace{6pt}\hfill\argumentlabel{#2}}%
+ \par\vspace{6pt}}
 \newcommand{\hr}{\par{\color{quiet}\hrule height .8pt}\par}
 \newcommand{\repo}{\href{https://github.com/tavisrudd/skewness-k3}{\mono{github.com/tavisrudd/skewness-k3}}}
 \newcommand{\plate}[4]{\newpage\def\pageno{#1}%
@@ -63,7 +71,7 @@
 \node[above,secondary] at (10.2,2.4) {shrink the window};
 \end{tikzpicture}
 \vspace{12pt}
-\captionline{For six independent draws from one normal law the shaded probability is
+\captionline{\argumentlabel{illustration} For six independent draws from one normal law the shaded probability is
 asymptotic to width times height. The profile is schematic. The height at
 zero is the exact quantity we seek.}
 \end{minipage}
@@ -74,7 +82,7 @@ zero is the exact quantity we seek.}
 \plate{1}{THE SAMPLE}{Why can we measure a density at a critical value?}
 {Subtracting the mean and dividing by length leaves a random direction. At twenty of those directions the skewness is stationary at zero.}
 \begin{panel}
-\sub{Six observations give one direction}
+\sub{Six observations, one direction}{local argument}
 Take six independent draws from the same nondegenerate normal law.
 Write $m_j=\frac16\sum_i(X_i-\bar X)^j$. A shift and a positive rescaling
 leave $G=m_3/m_2^{3/2}$ unchanged.
@@ -102,7 +110,7 @@ space $\sum y_i=0$. Its unit direction $y$ is uniform on $S^4$, and
 \]
 \end{panel}\hfill
 \begin{panel}
-\sub{A corner in the level sets}
+\sub{A corner in the level sets}{local argument}
 The stationary zeroes have three entries of each sign, all of magnitude
 $1/\sqrt6$. Near each, Morse coordinates give $G=u-v$, where $u$ and $v$
 are squared radii of two real pairs.
@@ -132,7 +140,7 @@ as the level crosses zero.
 \plate{2}{THE QUARTIC}{How does a cubic give a reciprocal quartic?}
 {The zero level, up to scale, is the Segre cubic. Six signed pentagons parametrize it by quadrics on a four-dimensional space.}
 \begin{panel}
-\sub{Read one quadratic off a pentagon}
+\sub{One quadratic from a pentagon}{exact example}
 Let $\sum_{i=1}^5 u_i=0$. Put $u_i u_j$ on edge $ij$. Add the five
 boundary terms, subtract the five diagonals and divide by $\sqrt{12}$.
 This gives the first coordinate of $Y(u)$.
@@ -154,7 +162,7 @@ complements, so $\sum_jY_j^3$ is alternating. It has degree six, too small
 to contain the degree-ten Vandermonde factor. Thus it vanishes.
 \end{panel}\hfill
 \begin{panel}
-\sub{Take the squared length}
+\sub{Take the squared length}{local argument}
 With $p_j=\sum u_i^j$, direct expansion gives
 \[
  Q=3\|Y(u)\|^2=(13p_2^2-20p_4)/8 .
@@ -184,7 +192,7 @@ $\int_0^\infty e^{-r^4 Q}r^3\,dr=1/(4Q)$.
 \plate{3}{THE RESIDUE}{Where is the K3 surface in the integral?}
 {The denominator vanishes in five real projective directions. Replacing each point by its directions of approach separates the surface from the real domain.}
 \begin{panel}
-\sub{Cancel the double zero}
+\sub{Cancel the double zero}{local argument}
 Near a zero of $Q$, use the blowup chart $(x,y,z)=(r,rs,rt)$.
 The Jacobian and the quartic both acquire a factor $r^2$.
 \begin{fig}
@@ -198,7 +206,7 @@ The Jacobian and the quartic both acquire a factor $r^2$.
 \node at (2.45,.4) {one point};
 \node at (9.3,.19) {five sample directions};
 \end{fig}
-\captionline{Schematic two-dimensional slice. The full exceptional set over
+\captionline{\argumentlabel{illustration} A two-dimensional slice of the blowup. The full exceptional set over
 each point is a projective plane. The reduced quadratic term is positive
 in every real direction.}
 \medskip
@@ -207,7 +215,7 @@ set. Its complex pole surface $S$ is a smooth quartic resolution, a K3
 surface with no real points.
 \end{panel}\hfill
 \begin{panel}
-\sub{Trade the domain for a tube}
+\sub{Trade the domain for a tube}{local argument}
 The real three-dimensional domain $M$ bounds a four-chain in the complex
 blowup, whose third homology vanishes. The chain meets $S$ in a two-cycle
 $\beta$. Removing a little tube leaves two boundary pieces.
@@ -222,7 +230,7 @@ $\beta$. Removing a little tube leaves two boundary pieces.
 \node at (5.3,4.82) {one normal circle per point};
 \draw[->,secondary] (6.12,4.52)--(6,3.8);
 \end{fig}
-\captionline{Incidence diagram in the complex manifold. The circles show
+\captionline{\argumentlabel{illustration} A schematic view of the tube in the complex manifold. The circles show
 normal fibers over the intersection cycle. The real integration domain lies
 in the complement.}
 \medskip
@@ -235,7 +243,7 @@ metric on the centered space, taking absolute values gives the formula below.
 \plate{4}{THE CYCLE}{Five intersections determine the period}
 {Move through the pencil $p_2^2-tp_4=0$ from the double quadric at $t=0$ to the five nodes at $t=20/13$. The real domain misses every intermediate surface.}
 \begin{panel}
-\sub{One imaginary ball per node}
+\sub{One imaginary ball per node}{from the paper}
 Near a node the approaching surface has equation
 $z_1^2+z_2^2+z_3^2=-\epsilon$, $\epsilon>0$.
 The imaginary sphere bounds a ball that meets real space once.
@@ -249,7 +257,7 @@ The imaginary sphere bounds a ball that meets real space once.
 \node[right] at (6.05,.58) {$-i\sqrt\epsilon$};
 \node[blue] at (3.95,2.2) {real locus};
 \end{fig}
-\captionline{Schematic slice along one imaginary diameter. The boundary
+\captionline{\argumentlabel{illustration} A schematic slice along one imaginary diameter. The boundary
 intersection formula gives pairing $\pm1$ with the vanishing sphere.}
 \medskip
 At the double cover, pulling back half the ruling difference gives
@@ -257,7 +265,7 @@ square $-1$. Each vanishing sphere has square $-2$. Projecting away its
 component increases the square by $1/2$. The five spheres are disjoint.
 \end{panel}\hfill
 \begin{panel}
-\sub{Only two lattice points fit}
+\sub{Two lattice points fit}{visual proof}
 The projected square is $-1+5/2=3/2$. Symmetry puts this vector in the
 transcendental plane. Hashimoto's lattice has perpendicular axes of squares
 6 and 20. The integral pairings $m,n$ must satisfy
@@ -283,7 +291,7 @@ and $|m|\le3$. If $m=0$ then $n^2=30$, which is impossible.}
 \plate{5}{THE SCALE}{Why is only a power of two left?}
 {Two products of elliptic curves have the same Kummer surface. The Shioda--Inose construction relates it to our K3 surface.}
 \begin{panel}
-\sub{Four elliptic periods in two pairs}
+\sub{Four periods in two pairs}{from the paper}
 The four complex multiplication parameters are
 $\tau_a=i\sqrt{30}/a$ for $a=1,2,3,5$. Pair the curves related by
 the ramified prime 3. Each pair gives a differential comparison factor $c_{ab}$.
@@ -308,7 +316,7 @@ the product of periods. Writing $d=\alpha P^{1/4}$ gives
 \]
 \end{panel}\hfill
 \begin{panel}
-\sub{Compare integral differentials}
+\sub{Compare the differentials}{from the paper}
 Galois conjugation permutes the two comparisons after taking twelfth
 powers. Thus $\alpha^{24}$ is rational. To track prime factors we use a
 second model, given by the first three elementary symmetric functions in
@@ -336,7 +344,7 @@ The factor $5^{12}$ in $640^{12}$ cancels the full odd denominator.
 \plate{6}{THE BOUNDS}{How can a short interval prove an exact formula?}
 {Estimate the spherical integral and the proposed Gamma value independently. Only one power of two fits between the resulting bounds.}
 \begin{panel}
-\sub{Bound the two sides separately}
+\sub{Bound the two sides}{from the paper}
 For $z=1-4Q/5$ the reciprocal splits into forty polynomial terms and
 a positive remainder. Exact Gaussian moments give the mean of the sum.
 \[
@@ -356,7 +364,7 @@ a positive remainder. Exact Gaussian moments give the mean of the sum.
 \draw[->,secondary] (5,2.55)--(2.12,1.5);
 \end{scope}
 \end{fig}
-\captionline{One comparison function in a cap about a zero. The picture
+\captionline{\argumentlabel{illustration} One comparison function in a cap about a zero. The picture
 uses nine strips. The certificate uses 900, with separate bounds for the
 angular average and the region outside the caps.}
 \medskip
@@ -364,7 +372,7 @@ For $D$ a product of four eta values gives rapidly convergent bounds
 using exponential series. Both calculations use rational endpoints.
 \end{panel}\hfill
 \begin{panel}
-\sub{Read the answer on the number line}
+\sub{Read the number line}{visual proof}
 The two enclosures have very different widths. Even the wider one is
 accurate enough after we take the ratio to the 24th power.
 \[
