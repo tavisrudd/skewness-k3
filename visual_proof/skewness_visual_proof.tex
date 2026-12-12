@@ -1,0 +1,393 @@
+\pdftrailerid{}
+\documentclass[10pt]{article}
+\usepackage[a4paper,landscape,left=15mm,right=15mm,top=14mm,bottom=15mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,stix2,plex-mono,microtype,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={How Often Is Skewness Almost Zero?},
+ pdfauthor={Tavis Rudd},pdfsubject={A visual guide to the proof of A K3 Period for the Density of Sample Skewness at Zero}}
+\definecolor{ink}{HTML}{282820}
+\definecolor{blue}{HTML}{254C87}
+\definecolor{red}{HTML}{AD3D28}
+\definecolor{gold}{HTML}{94712B}
+\definecolor{secondary}{HTML}{514F45}
+\definecolor{quiet}{HTML}{F0F0EF}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\newcommand{\sizeat}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\mono}[1]{{\color{blue}\ttfamily\sizeat{9}{11}#1}}
+\newcommand{\captionline}[1]{\par{\color{secondary}\sizeat{9.5}{11.5}#1\par}}
+\newcommand{\sub}[1]{{\sizeat{16}{18}#1\par}\vspace{6pt}}
+\newcommand{\hr}{\par{\color{quiet}\hrule height .8pt}\par}
+\newcommand{\repo}{\href{https://github.com/tavisrudd/skewness-k3}{\mono{github.com/tavisrudd/skewness-k3}}}
+\newcommand{\plate}[4]{\newpage\def\pageno{#1}%
+ \mono{VISUAL PROOF / 0#1 / #2}\par\vspace{8pt}
+ {\sizeat{22}{25}#3\par}\vspace{4pt}
+ {\sizeat{12}{14}#4\par}\vspace{11pt}\hr\vspace{13pt}}
+\newcommand{\takeaway}[1]{\par\vfill\hr\vspace{10pt}
+ {\centering\sizeat{13}{16}\bfseries #1\par}
+ \vspace{15pt}\repo\hfill\mono{\pageno/6}}
+\newenvironment{panel}{\begin{minipage}[t]{.483\linewidth}\sizeat{10.5}{12.6}\raggedright}{\end{minipage}}
+\newenvironment{fig}{\par\vspace{8pt}\centering\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,line cap=round,line join=round,every node/.style={font=\sizeat{10.5}{12.6}}]
+ \path[use as bounding box] (0,0) rectangle (12,5.4);}
+ {\end{tikzpicture}\par\vspace{7pt}\raggedright}
+\tikzset{axis/.style={secondary,thin,->},solidline/.style={blue,line width=1.2pt},
+ other/.style={gold,densely dashed,line width=1.1pt},highlight/.style={red,line width=1.3pt}}
+\begin{document}\color{ink}\sizeat{10.5}{12.6}
+\mono{VISUAL PROOF / SAMPLE SKEWNESS}\par
+\vfill
+\begin{minipage}{.466\linewidth}
+{\sizeat{36}{40}How often is skewness\\almost zero?\par}
+\vspace{15pt}
+{\sizeat{15}{19}A visual guide to the proof\par}
+\vspace{32pt}
+{\sizeat{13}{16}A K3 Period for the Density of\\Sample Skewness at Zero\par}
+\vspace{11pt}
+\mono{Tavis Rudd / December 2026}
+\end{minipage}\hfill
+\begin{minipage}{.50\linewidth}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
+\fill[blue!8] (4.5,1)--(4.5,5.45)--(6.3,6.2)--(8.1,5.45)--(8.1,1)--cycle;
+\draw[axis] (.35,1)--(12.4,1) node[right] {$G$};
+\draw[secondary,dashed] (4.5,1)--(4.5,5.45) (8.1,1)--(8.1,5.45);
+\draw[solidline,line width=1.65pt] (.6,3.825)--(6.3,6.2)--(12,3.825);
+\draw[highlight] (6.3,1)--(6.3,6.2);
+\fill[red] (6.3,6.2) circle(2.6pt) node[above=5pt] {\large$d=f_G(0)$};
+\foreach \x/\s in {4.5/{-h},6.3/0,8.1/h} \node[below] at (\x,1) {$\s$};
+\node[fill=white,inner sep=3pt] at (6.3,3.1) {\large$2hd+o(h)$};
+\draw[->,secondary] (9.7,2.4)--(8.3,2.4);
+\node[above,secondary] at (10.2,2.4) {shrink the window};
+\end{tikzpicture}
+\vspace{12pt}
+\captionline{For six independent draws from one normal law the shaded probability is
+asymptotic to width times height. The profile is schematic. The height at
+zero is the exact quantity we seek.}
+\end{minipage}
+\vfill
+\hr\vspace{10pt}
+\repo\hfill\mono{A visual guide in six plates}
+
+\plate{1}{THE SAMPLE}{Why can we measure a density at a critical value?}
+{Subtracting the mean and dividing by length leaves a random direction. At twenty of those directions the skewness is stationary at zero.}
+\begin{panel}
+\sub{Six observations give one direction}
+Take six independent draws from the same nondegenerate normal law.
+Write $m_j=\frac16\sum_i(X_i-\bar X)^j$. A shift and a positive rescaling
+leave $G=m_3/m_2^{3/2}$ unchanged.
+\begin{fig}
+\foreach \y/\txt in {4.55/{sample},2.9/{center},1.25/{normalize}}{
+ \draw[secondary] (2.65,\y)--(11.5,\y);
+ \node[anchor=west] at (0,\y) {\txt};}
+\draw[secondary,dashed] (6.4,.65)--(6.4,3.4);
+\foreach \x in {-3,-2,-1,1,2,3}{
+ \fill[blue] ({7.6+1.1*\x},4.55) circle(2.5pt);
+ \draw[secondary!60,->] ({7.6+1.1*\x},4.3)--({6.4+1.1*\x},3.12);
+ \fill[blue] ({6.4+1.1*\x},2.9) circle(2.5pt);
+ \draw[secondary!60,->] ({6.4+1.1*\x},2.66)--({6.4+0.53*\x},1.47);
+ \fill[red] ({6.4+0.53*\x},1.25) circle(2.5pt);}
+\node[above] at (7.6,4.63) {$\bar X$};
+\node[below] at (6.4,.7) {$0$};
+\end{fig}
+\captionline{Example with centered values $\pm1,\pm2,\pm3$. The last row
+uses a magnified scale. The cubed terms cancel in pairs.}
+\medskip
+The centered normal law is rotationally invariant in the five-dimensional
+space $\sum y_i=0$. Its unit direction $y$ is uniform on $S^4$, and
+\[
+ G=\sqrt6\sum_i y_i^3.
+\]
+\end{panel}\hfill
+\begin{panel}
+\sub{A corner in the level sets}
+The stationary zeroes have three entries of each sign, all of magnitude
+$1/\sqrt6$. Near each, Morse coordinates give $G=u-v$, where $u$ and $v$
+are squared radii of two real pairs.
+\begin{fig}
+\begin{scope}[shift={(3.75,.65)}]
+\fill[blue!5] (0,0)--(4.2,0)--(0,4.2)--cycle;
+\draw[axis] (0,0)--(4.95,0) node[right] {$u$};
+\draw[axis] (0,0)--(0,4.55) node[above] {$v$};
+\draw[secondary,dashed] (0,4.2)--(4.2,0);
+\draw[solidline] (0,0)--(2.1,2.1) node[above right] {$G=0$};
+\draw[other] (0,1.45)--(1.375,2.825) node[above right] {$-h$};
+\draw[highlight] (1.45,0)--(2.825,1.375) node[above right] {$+h$};
+\fill[red] (0,0) circle(2.4pt);
+\node[left] at (-.12,0) {critical point};
+\end{scope}
+\end{fig}
+\captionline{Exact local model with a triangular cutoff. A level segment
+changes its starting axis as it passes through the origin. Its length varies continuously.}
+\medskip
+Polar area in each pair is proportional to the differential of its
+squared radius. After angular averaging, the local density integrates a bounded
+continuous weight along these moving segments. It stays finite and continuous
+as the level crosses zero.
+\end{panel}
+\takeaway{The probability of $|G|<h$ is $2hd+o(h)$. We can compute $d$ on the zero level itself.}
+
+\plate{2}{THE QUARTIC}{How does a cubic give a reciprocal quartic?}
+{The zero level, up to scale, is the Segre cubic. Six signed pentagons parametrize it by quadrics on a four-dimensional space.}
+\begin{panel}
+\sub{Read one quadratic off a pentagon}
+Let $\sum_{i=1}^5 u_i=0$. Put $u_i u_j$ on edge $ij$. Add the five
+boundary terms, subtract the five diagonals and divide by $\sqrt{12}$.
+This gives the first coordinate of $Y(u)$.
+\begin{fig}
+\foreach \i in {0,...,4}{
+ \coordinate (p\i) at ({4+2*cos(90-72*\i)},{2.6+2*sin(90-72*\i)});
+ \node at ({4+2.42*cos(90-72*\i)},{2.6+2.42*sin(90-72*\i)}) {$u_{\the\numexpr\i+1\relax}$};}
+\draw[other] (p0)--(p2)--(p4)--(p1)--(p3)--cycle;
+\draw[solidline] (p0)--(p1)--(p2)--(p3)--(p4)--cycle;
+\foreach \i in {0,...,4}\fill[ink] (p\i) circle(2pt);
+\draw[solidline] (7.6,3.2)--(8.8,3.2) node[right,ink] {$+\,u_i u_j$};
+\draw[other] (7.6,2.25)--(8.8,2.25) node[right,ink] {$-\,u_i u_j$};
+\end{fig}
+\captionline{The six distinct sign patterns obtained by even permutations
+give the six coordinates. Each edge occurs three times with each sign.}
+\medskip
+The entries sum to zero. Odd permutations exchange pentagons with
+complements, so $\sum_jY_j^3$ is alternating. It has degree six, too small
+to contain the degree-ten Vandermonde factor. Thus it vanishes.
+\end{panel}\hfill
+\begin{panel}
+\sub{Take the squared length}
+With $p_j=\sum u_i^j$, direct expansion gives
+\[
+ Q=3\|Y(u)\|^2=(13p_2^2-20p_4)/8 .
+\]
+Its five zero lines come from permuting $(4,-1,-1,-1,-1)$.
+\begin{fig}
+\begin{scope}[shift={(6,2.68)},x=1.45cm,y=1.45cm]
+\draw[axis] (-3.6,0)--(3.7,0) node[right] {$a$};
+\draw[axis] (0,-1.55)--(0,1.58) node[above] {$b$};
+\foreach \s in {-1,1}{
+\draw[solidline,domain=-3.45:3.45,samples=111,smooth] plot (\x,{\s*sqrt(2/(2.5*\x*\x+sqrt(6.25*\x*\x*\x*\x+1.5)))});
+}
+\draw[highlight,dashed] (-3.35,0)--(3.35,0);
+\node at (1.6,.85) {$Q=1$};
+\node at (-1.9,-.82) {$Q=0$ on the axis};
+\end{scope}
+\end{fig}
+\captionline{Exact section in the orthonormal directions proportional to
+$(4,-1,-1,-1,-1)$ and $(0,1,-1,0,0)$. Here $Q=\frac52a^2b^2+\frac38b^4$.}
+\medskip
+The projective map has degree one. Its Jacobian cancels the gradient
+in the level integral. The remaining radial integration gives
+$\int_0^\infty e^{-r^4 Q}r^3\,dr=1/(4Q)$.
+\end{panel}
+\takeaway{For a uniform direction on $S^3$ in the centered five-coordinate space, $d=(\sqrt5/8)\,\mathbb E(1/Q)$.}
+
+\plate{3}{THE RESIDUE}{Where is the K3 surface in the integral?}
+{The denominator vanishes in five real projective directions. Replacing each point by its directions of approach separates the surface from the real domain.}
+\begin{panel}
+\sub{Cancel the double zero}
+Near a zero of $Q$, use the blowup chart $(x,y,z)=(r,rs,rt)$.
+The Jacobian and the quartic both acquire a factor $r^2$.
+\begin{fig}
+\foreach \j in {-2,-1,0,1,2}{
+ \draw[solidline] (.5,{2.7-.83*\j})--(4.4,{2.7+.83*\j});
+ \draw[solidline] (7.35,{2.7+.83*\j})--(11.25,{2.7+.83*\j});}
+\fill[red] (2.45,2.7) circle(2.6pt);
+\draw[highlight] (9.3,.48)--(9.3,4.92);
+\foreach \j in {-2,-1,0,1,2}\fill[red] (9.3,{2.7+.83*\j}) circle(2pt);
+\draw[->,secondary] (4.9,2.7)--(6.85,2.7);
+\node at (2.45,.4) {one point};
+\node at (9.3,.19) {five sample directions};
+\end{fig}
+\captionline{Schematic two-dimensional slice. The full exceptional set over
+each point is a projective plane. The reduced quadratic term is positive
+in every real direction.}
+\medskip
+The volume form divided by $Q$ now extends across the real exceptional
+set. Its complex pole surface $S$ is a smooth quartic resolution, a K3
+surface with no real points.
+\end{panel}\hfill
+\begin{panel}
+\sub{Trade the domain for a tube}
+The real three-dimensional domain $M$ bounds a four-chain in the complex
+blowup, whose third homology vanishes. The chain meets $S$ in a two-cycle
+$\beta$. Removing a little tube leaves two boundary pieces.
+\begin{fig}
+\fill[blue!5] (1,1.05)--(8.1,1.05)--(11.1,3.65)--(4,3.65)--cycle;
+\draw[blue] (1,1.05)--(8.1,1.05)--(11.1,3.65)--(4,3.65)--cycle;
+\draw[other] (2.6,1.66)--(9.3,2.98);
+\foreach \x in {3.8,5.95,8.1}{
+ \draw[highlight,->] (\x,{1.66+(\x-2.6)*.197}) ++(.66,0) arc[start angle=0,end angle=346,x radius=.66,y radius=1.32];}
+\node[blue] at (9.6,1.33) {$S$};
+\node[gold] at (2.2,1.72) {$\beta$};
+\node at (5.3,4.82) {one normal circle per point};
+\draw[->,secondary] (6.12,4.52)--(6,3.8);
+\end{fig}
+\captionline{Incidence diagram in the complex manifold. The circles show
+normal fibers over the intersection cycle. The real integration domain lies
+in the complement.}
+\medskip
+Integrating once round each fiber contributes $2\pi i$ times the
+residue $\omega$. With projective volume normalized by the Euclidean
+metric on the centered space, taking absolute values gives the formula below.
+\end{panel}
+\takeaway{The density is an absolute period, $d=\dfrac{\sqrt5}{4\pi}\left|\int_\beta\omega\right|$. Which cycle is $\beta$?}
+
+\plate{4}{THE CYCLE}{Five intersections determine the period}
+{Move through the pencil $p_2^2-tp_4=0$ from the double quadric at $t=0$ to the five nodes at $t=20/13$. The real domain misses every intermediate surface.}
+\begin{panel}
+\sub{One imaginary ball per node}
+Near a node the approaching surface has equation
+$z_1^2+z_2^2+z_3^2=-\epsilon$, $\epsilon>0$.
+The imaginary sphere bounds a ball that meets real space once.
+\begin{fig}
+\fill[blue!6] (1,1.7)--(7.8,1.7)--(10.6,3.7)--(3.8,3.7)--cycle;
+\draw[blue] (1,1.7)--(7.8,1.7)--(10.6,3.7)--(3.8,3.7)--cycle;
+\draw[highlight,<->] (5.8,.58)--(5.8,4.82);
+\foreach \y in {.58,4.82}\fill[red] (5.8,\y) circle(2.7pt);
+\fill[ink] (5.8,2.7) circle(2.5pt) node[right=4pt] {one crossing};
+\node[right] at (6.05,4.82) {$+i\sqrt\epsilon$};
+\node[right] at (6.05,.58) {$-i\sqrt\epsilon$};
+\node[blue] at (3.95,2.2) {real locus};
+\end{fig}
+\captionline{Schematic slice along one imaginary diameter. The boundary
+intersection formula gives pairing $\pm1$ with the vanishing sphere.}
+\medskip
+At the double cover, pulling back half the ruling difference gives
+square $-1$. Each vanishing sphere has square $-2$. Projecting away its
+component increases the square by $1/2$. The five spheres are disjoint.
+\end{panel}\hfill
+\begin{panel}
+\sub{Only two lattice points fit}
+The projected square is $-1+5/2=3/2$. Symmetry puts this vector in the
+transcendental plane. Hashimoto's lattice has perpendicular axes of squares
+6 and 20. The integral pairings $m,n$ must satisfy
+\[
+ m^2/6+n^2/20=3/2.
+\]
+\begin{fig}
+\begin{scope}[shift={(6,2.68)},x=.428cm,y=.428cm]
+\foreach \x in {-5,...,5}\foreach \y in {-5,...,5}\fill[secondary!65] (\x,\y) circle(1pt);
+\draw[axis] (-6.35,0)--(6.35,0) node[right] {$m$};
+\draw[axis] (0,-5.7)--(0,6.12) node[above right] {$n$};
+\draw[solidline] (0,0) ellipse[x radius=3,y radius=5.47723];
+\foreach \x in {-3,3}\fill[red] (\x,0) circle(3pt);
+\node[left,fill=white] at (-3.48,1.05) {$(-3,0)$};
+\node[right,fill=white] at (3.48,1.05) {$(3,0)$};
+\end{scope}
+\end{fig}
+\captionline{The ellipse is drawn to scale. Its equation gives $3\mid m$
+and $|m|\le3$. If $m=0$ then $n^2=30$, which is impossible.}
+\end{panel}
+\takeaway{Up to sign, the period vector is half the short lattice vector. The remaining scale belongs to the differential.}
+
+\plate{5}{THE SCALE}{Why is only a power of two left?}
+{Two products of elliptic curves have the same Kummer surface. The Shioda--Inose construction relates it to our K3 surface.}
+\begin{panel}
+\sub{Four elliptic periods in two pairs}
+The four complex multiplication parameters are
+$\tau_a=i\sqrt{30}/a$ for $a=1,2,3,5$. Pair the curves related by
+the ramified prime 3. Each pair gives a differential comparison factor $c_{ab}$.
+\begin{fig}
+\foreach \y/\a/\b in {4.15/1/3,1.25/2/5}{
+ \draw[solidline] (2.15,\y)--(5.4,\y);
+ \node[above] at (3.77,\y) {degree 3};
+ \node[left] at (2.15,\y) {$E_{\a}$};
+ \node[right] at (5.4,\y) {$E_{\b}$};
+ \draw[other,->] (6.47,\y)--(9.9,2.7);
+ \node at (8,\y) {$c_{\a\b}$};}
+\node[right] at (9.91,2.7) {$S$};
+\end{fig}
+\captionline{Solid segments represent isogenies. Dashed arrows stand for
+comparisons through the common Kummer surface of the two products.}
+\medskip
+Put $\chi(a)=(\frac{-120}{a})$ in the Kronecker convention and
+$P=\prod_{a=1}^{119}\Gamma(a/120)^{\chi(a)}$. Chowla--Selberg evaluates
+the product of periods. Writing $d=\alpha P^{1/4}$ gives
+\[
+ \alpha^2=|c_{13}c_{25}|/128 .
+\]
+\end{panel}\hfill
+\begin{panel}
+\sub{Compare integral differentials}
+Galois conjugation permutes the two comparisons after taking twelfth
+powers. Thus $\alpha^{24}$ is rational. To track prime factors we use a
+second model, given by the first three elementary symmetric functions in
+six coordinates.
+\begin{fig}
+\node at (6,4.86) {$\omega=\pm\omega'/\sqrt5$};
+\draw[secondary] (1,2.58)--(11,2.58);
+\foreach \x/\p/\v in {1.7/2/{?},4.4/3/{0},7.1/5/{-\frac12},10.1/{p>5}/{0}}{
+ \node at (\x,1.86) {$\p$};
+ \node at (\x,3.36) {$\v$};}
+\draw[highlight] (1.7,2.58) circle(3pt);
+\foreach \x in {4.4,10.1}\fill[blue] (\x,2.58) circle(2.3pt);
+\draw[gold,thick] (7.1,2.78)--(7.3,2.58)--(7.1,2.38)--(6.9,2.58)--cycle;
+\node[secondary] at (6,.75) {residue characteristic};
+\end{fig}
+\captionline{Entries above the line give $v_p(c_{ab})$, with $v_p(p)=1$.
+At odd primes the six-coordinate residue $\omega'$ contributes no valuation.
+The change of form accounts for the half at five.}
+\medskip
+For $D=P^{1/4}/\sqrt{640}$ we have $R=(d/D)^{24}=640^{12}\alpha^{24}$.
+The factor $5^{12}$ in $640^{12}$ cancels the full odd denominator.
+\end{panel}
+\takeaway{The positive rational number $R$ has no odd prime factor in its numerator or denominator. Hence $R=2^k$, $k\in\mathbb Z$.}
+
+\plate{6}{THE BOUNDS}{How can a short interval prove an exact formula?}
+{Estimate the spherical integral and the proposed Gamma value independently. Only one power of two fits between the resulting bounds.}
+\begin{panel}
+\sub{Bound the two sides separately}
+For $z=1-4Q/5$ the reciprocal splits into forty polynomial terms and
+a positive remainder. Exact Gaussian moments give the mean of the sum.
+\[
+ \frac1Q=\frac45\sum_{j=0}^{39}z^j+\frac{z^{40}}Q .
+\]
+\begin{fig}
+\begin{scope}[shift={(1.25,1)}]
+\draw[axis] (0,0)--(10,0) node[right] {$r$};
+\draw[axis] (0,0)--(0,3.85);
+\foreach \x in {0,1,...,8}{
+ \pgfmathsetmacro\val{3.3*pow(1-2*(\x/20)^2,40)}
+ \draw[blue!70,thin] (\x,0) rectangle ({\x+1},\val);}
+\draw[highlight,samples=101,domain=0:9] plot (\x,{3.3*pow(1-2*(\x/20)^2,40)});
+\node[below] at (9,0) {$9/20$};
+\node[below] at (0,0) {$0$};
+\node at (6,2.7) {$(1-2r^2)^{40}$};
+\draw[->,secondary] (5,2.55)--(2.12,1.5);
+\end{scope}
+\end{fig}
+\captionline{One comparison function in a cap about a zero. The picture
+uses nine strips. The certificate uses 900, with separate bounds for the
+angular average and the region outside the caps.}
+\medskip
+For $D$ a product of four eta values gives rapidly convergent bounds
+using exponential series. Both calculations use rational endpoints.
+\end{panel}\hfill
+\begin{panel}
+\sub{Read the answer on the number line}
+The two enclosures have very different widths. Even the wider one is
+accurate enough after we take the ratio to the 24th power.
+\[
+ \begin{aligned}
+ 0.68766&<d<0.69098,\\
+ 0.6891004&<D<0.6891012 .
+ \end{aligned}
+\]
+\begin{fig}
+\draw[axis] (.5,2.35)--(11.5,2.35) node[right] {$R$};
+\foreach \x/\v in {1.25/{1/2},4.4/1,10.7/2}{
+ \fill[blue] (\x,2.35) circle(2.6pt);
+ \node[below=5pt] at (\x,2.35) {$\v$};}
+\draw[highlight] (4.0913,2.79)--(4.8284,2.79);
+\foreach \x/\X/\v in {4.0913/2.6/0.951,4.8284/6.2/1.068}{
+ \draw[red] (\x,2.19)--(\x,3.24)--(\X,4.04) node[above] {$\v$};}
+\node[secondary] at (6,.68) {Three consecutive powers of two};
+\end{fig}
+\captionline{Linear scale. The open interval $0.951<R<1.068$ contains
+exactly one allowed point. Thus $R=1$, and both $d$ and $D$ are positive.}
+\medskip
+For six observations, a window of half-width $h$ therefore has
+probability about $1.3782h$ to first order as $h$ tends to zero.
+\end{panel}
+\takeaway{The height at zero is $\displaystyle f_G(0)=\frac1{\sqrt{640}}\left(\prod_{a=1}^{119}\Gamma(a/120)^{\chi(a)}\right)^{1/4}=0.68910\ldots$}
+\end{document}

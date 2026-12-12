@@ -1,0 +1,155 @@
+\pdftrailerid{}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array}
+\usepackage[hidelinks,pdfusetitle]{hyperref}
+\hypersetup{pdfsubject={Sample skewness and absolute periods of K3 surfaces},
+ pdfkeywords={sample skewness, Segre cubic, K3 surface, Chowla--Selberg, complex multiplication}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Pj}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\NS}{NS}
+\newcommand{\evidence}[1]{\ignorespaces}
+\title{A K3 Period for the Density of Sample Skewness at Zero}
+\author{Tavis Rudd}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+How often do six independent draws from the same normal distribution give a sample with almost no skewness? The sampling law of skewness has been studied since Fisher's work in 1930. For six observations the density of unadjusted skewness has a corner at zero. We prove that its height is $0.68910\ldots$ and evaluate it exactly in terms of Gamma values at fractions with denominator 120. This gives a local benchmark for approximations to the sampling law. We identify a cycle on a K3 surface and compare its period with elliptic periods. This comparison leaves a discrete ambiguity in the scale, which a certified interval resolves.
+\end{abstract}
+
+\section{The central ordinate}\label{sec:intro}
+
+Fisher in 1930 and McKay in 1933 obtained the sampling densities of
+skewness for three and four normal observations, respectively
+\cite[\S1]{NHO}. Geary's recurrence expresses the density for $n$
+observations as an integral of the density for $n-1$
+\cite{Geary,NHO}. We ask a more local question. For six observations,
+how much probability lies in a narrow interval about zero?
+
+Let $X_1,\ldots,X_6$ be independent observations from a common nondegenerate
+normal distribution. Set
+\[
+ m_j=\frac16\sum_{i=1}^6(X_i-\bar X)^j,\qquad G=\frac{m_3}{m_2^{3/2}}.
+\]
+The divisor is six in both moments. Symmetry tells us that $G$ is as
+likely to be positive as negative. It says little about how often $G$
+is close to zero. For a small tolerance $h>0$, that probability is
+\[
+ \Pr\{|G|<h\}=2hd+o(h).
+\]
+We evaluate $d$, the height of the density at its center.
+
+\begin{theorem}\label{thm:central-density}
+The signed statistic $G$ has a continuous density in a neighborhood of zero.
+For the Kronecker character $\chi(a)=\bigl(\frac{-120}{a}\bigr)$ put
+\[
+ P=\prod_{a=1}^{119}\Gamma(a/120)^{\chi(a)},\qquad D=\frac{P^{1/4}}{\sqrt{640}},
+\]
+with the positive fourth root. Then
+\[
+ d=f_G(0)=D=0.68910\ldots\, .
+\]
+\end{theorem}
+
+For example, the leading term for a tolerance of $0.01$ is about
+$1.38\%$. The density has a corner at zero. In fact
+$f_G(x)=d-5|x|/12+O(x^2)$ (Corollary~\ref{cor:corner}).
+The slope measures how quickly the density falls away on either side.
+It leaves the height $d$ undetermined.
+
+\paragraph{The small-sample problem.}
+Setting the argument to zero in Geary's recurrence
+\cite[\S4, (6)]{NHO} still requires the five-observation density
+at a range of arguments. We instead integrate directly over samples
+with zero skewness. This gives a way to check approximations to the law
+of $G$, traditionally written $\sqrt{b_1}$.
+Mulholland \cite[Summary]{Mulholland} combined singular terms with
+moment corrections to approximate the density and tabulate distribution
+functions for samples of sizes four through twelve.
+Nakagawa, Hashiguchi and Ono \cite[\S4]{NHO} approximate the density
+by a Fourier cosine series. Even when a smooth approximation gives an
+accurate height, it cannot reproduce both one-sided slopes at zero.
+Our evaluation is local to that point.
+
+\paragraph{Why six?}
+The sample $(-1,-1,-1,1,1,1)$ explains one difficulty with this question.
+At that configuration the numerator vanishes and so does its first variation
+among centered samples. Thus zero is a critical value. After dividing the
+centered sample by its length, we meet twenty such points on a four-sphere.
+Together they account for the corner. Their antipodal pairs are
+the ten nodes of the Segre cubic. The height depends on the entire
+zero level, including its smooth part.
+
+A quadratic parametrization of that cubic turns the density into the mean
+of the reciprocal of a quartic, up to a known factor. The quartic has five
+real projective zeros, each a node of the quartic. Resolving them separates the real domain of integration
+from the complex pole surface $S$. The latter is a K3 surface of Picard number
+twenty, often called a singular K3 surface even though $S$ itself is smooth.
+Hashimoto's calculation of its transcendental lattice
+\cite[Theorem~4.15]{Hashimoto} gives a rank-two lattice with Gram
+matrix $\diag(6,20)$. Its discriminant leads to the character in
+Theorem~\ref{thm:central-density}.
+
+Why is the denominator exactly $\sqrt{640}$? There are two scales to determine.
+First, which cycle gives the integral? We start at a double quadric
+where the intersection pairing is easy to compute. Each of the five
+quartic nodes then contributes a correction of $1/2$, because its
+vanishing sphere links the real domain once. Symmetry and the lattice
+identify the projection of the cycle onto the transcendental plane up to sign.
+Second, the differential on $S$ has to be compared with differentials on
+products of elliptic curves. We show by descent and integral comparison that
+\[
+ R=(d/D)^{24}\in 2^{\Z}.
+\]
+At this point even a coarse estimate can prove equality. We bound $d$ on
+the sphere and $D$ by an independent product expansion. The resulting interval
+for $R$ lies strictly between $1/2$ and $2$.
+
+\input{real}
+\input{cycle}
+\input{odd}
+\input{bounds}
+
+\input{disclosure}
+\begin{thebibliography}{99}
+\bibitem{Geary}
+R.~C.~Geary, \emph{The frequency distribution of $\sqrt{b_1}$ for
+samples of all sizes drawn at random from a normal population},
+\href{https://doi.org/10.1093/biomet/34.1-2.68}{Biometrika \textbf{34} (1947), 68--97}.
+\bibitem{Mulholland}
+H.~P.~Mulholland, \emph{On the null distribution of $\sqrt{b_1}$ for
+samples of size at most 25, with tables},
+\href{https://doi.org/10.1093/biomet/64.2.401}{Biometrika \textbf{64} (1977), 401--409}.
+\bibitem{NHO}
+S.~Nakagawa, H.~Hashiguchi and Y.~Ono, \emph{Approximation to probability
+density functions in sampling distributions based on Fourier cosine series},
+\href{https://arxiv.org/abs/2103.11712v2}{arXiv:2103.11712v2} (2021).
+\bibitem{Hashimoto}
+K.~Hashimoto, \emph{Period map of a certain K3 family with an
+$S_5$-action}, \href{https://arxiv.org/abs/0904.0072v1}{arXiv:0904.0072v1} (2009).
+\input{real-refs}
+\input{cycle-refs}
+\input{odd-refs}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,267 @@
+\section{The spherical density and the Segre cubic}\label{sec:sphere}
+
+Let $H=\{y\in\R^6:\sum_i y_i=0\}$, let $S(H)$ be its unit sphere, and put
+$f(y)=\sum_i y_i^3$. Centering the six observations gives an isotropic Gaussian
+on $H$. Its direction is uniform on $S(H)$, and on this sphere $G=\sqrt6 f$.
+Write $Z=\{f=0\}\subset H$ and $L=Z\cap S(H)$, with $Z_{\mathrm{reg}}$ and
+$L_{\mathrm{reg}}$ denoting their regular loci. The projectivization of $Z$ is
+the Segre cubic.
+
+\begin{proposition}\label{prop:spherical-density}
+Put $U=\{u\in\R^5:\sum_i u_i=0\}$, $p_j=\sum_i u_i^j$, and
+\[
+ Q(u)=-\frac52\left(p_4-\frac{13}{20}p_2^2\right).
+\]
+The law of $G$ has a continuous density near zero. For Euclidean surface
+measure $\dd\sigma$ on the unit sphere $S(U)$, its value at zero is
+\begin{equation}\label{eq:spherical-density}
+ d=\frac{\sqrt5}{16\pi^2}\int_{S(U)}\frac{\dd\sigma}{Q(u)}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+On $L$ the radial derivative of $f$ vanishes. Thus criticality there is
+equivalent to $\nabla_H f=0$, which means the $y_i^2$ are all equal. The
+critical points on $L$ are the twenty balanced sign vectors divided by
+$\sqrt6$. At each, the tangent space of $S(H)$ is the direct sum of the
+two mean-zero triples on the positive and negative coordinates. The
+Hessian of $f$ has signature $(2,2)$ on this space, since the ambient
+Hessian is $6\diag(y_i)$ and $\nabla_H f=0$ there.
+
+The Morse lemma gives local coordinates $(s,t)\in\R^2\times\R^2$ in which
+$f=|s|^2-|t|^2$. Multiply spherical volume by a smooth cutoff supported
+in the chart. In squared radii $a=|s|^2$ and $b=|t|^2$, angular integration
+gives a bounded continuous weight $w(a,b)\,\dd a\,\dd b$ on the closed
+quadrant, with compact support. The resulting density at $x$ for $f$ is
+$\int_{\max(0,-x)}^\infty w(x+b,b)\,\dd b$, which is continuous by dominated
+convergence. At $x=0$, the same change of variables on $a=b>0$ gives the
+coarea integral on the regular part of the level. The remaining spherical
+volume, after using cutoffs equal to one near the critical points, is
+supported on submersion charts near the zero level. Hence, with
+$\mathrm{vol}(S^4)=8\pi^2/3$, coarea and the scaling of $G$ give
+\begin{equation}\label{eq:skewness-coarea}
+ \int_{L_{\mathrm{reg}}}
+ \frac{\dd\mathcal H^3}{|\nabla_{S(H)}f|}=\sqrt6\,\mathrm{vol}(S^4)\,d.
+\end{equation}
+
+We use the quadrics through a five-point frame to parametrize the Segre
+cubic \cite[\S~2]{real-dolgachev-segre}. Index the ten edges of the complete
+graph on five vertices by $ab$ with $a<b$. Let $A$ be the unsigned
+edge-by-vertex incidence matrix and let $\Pi$ project orthogonally onto
+$\ker A^t$. If $J$ denotes an all-ones matrix, then
+$A^t A=3I+J$. Define $b(u)_{ab}=u_a u_b$ and $q(u)=\Pi b(u)$. Since
+$A^t b(u)=-(u_i^2)_i$ and $(3I+J)^{-1}=I/3-J/24$, we obtain
+\begin{equation}\label{eq:quartic-sum-of-squares}
+ 3\|q(u)\|^2=3\left(\frac{p_2^2-p_4}{2}-\frac{p_4}{3}
+                       +\frac{p_2^2}{24}\right)=Q(u).
+\end{equation}
+
+For $a_i=e_i-\mathbf1/5$ the vector $b(a_i)$ lies in $\operatorname{im}A$.
+The $[a_i]$ form a projective frame in $\Pj(U)$. The five quadrics obtained
+by pairing $q$ with a basis of $\ker A^t$ are independent. Indeed the
+symmetric matrix of each pairing kills $\mathbf1$, so its restriction to
+$U$ determines it. In frame coordinates with four coordinate points and
+the all-ones point, the full space of quadrics through the frame is spanned
+by differences of square-free products of distinct coordinates. This
+space has dimension five. Equality of all six products singles out the
+five frame points. At a coordinate point the differences with products
+omitting its nonzero coordinate give the three independent linear terms.
+At the all-ones point in the chart $x_4=1$, differences
+$x_4x_j-x_kx_j$ for distinct $j,k<4$ likewise have rank three. These
+facts also hold over $\C$.
+
+Choose one pentagon and take the six translates of its edge sign vector
+under $A_5$ as columns of a matrix $T$, using $+1$ on the pentagon.
+The stabilizer is the even dihedral group of order ten. The other orbit
+consists of the complements, since multiplication by $2$ on cyclic labels
+is an odd permutation taking a pentagon to its complement. The columns
+lie in $\ker A^t$ and sum to zero, by transitivity on edges and zero total
+edge sum. The group is transitive on equal, adjacent and disjoint edge
+pairs, since each pair stabilizer in $S_5$ contains an odd permutation.
+Thus $TT^t$ is a linear combination of $I,AA^t,J$. It kills
+$\operatorname{im} A$ and acts as a scalar on $\ker A^t$. Taking traces
+gives $TT^t=12\Pi$. Over $\R$ this yields
+\[
+ Y(u)=T^t q(u)/\sqrt{12}\in H,
+ \qquad Q(u)=3|Y(u)|^2.
+\]
+The sextic $f(Y(u))$ is alternating in the five coordinates, since odd
+permutations negate and permute the columns of $T$. After extending it to
+five independent variables by subtracting the mean, it is divisible by
+the degree-ten Vandermonde and hence vanishes.
+
+Blowing up the five reduced base points resolves $[Y]$. The cube of the
+divisor of the quadrics on this blowup is $2^3-5=3$, so the image has
+dimension three. The Segre cubic is irreducible since its singular locus
+consists of the ten projective balanced signs, as the computation of
+$\nabla_H f$ shows over $\C$ as well. Its degree is three, so $[Y]$ is
+birational. Along the line through $a_i,a_j$ one has
+$q(r a_i+s a_j)=rs\Pi e_{ij}$, by expanding the mixed term modulo
+$\operatorname{im} A$. The image $[T^t e_{ij}]$ is a node, because each
+row of $T$ is a balanced sign vector. These ten images are distinct,
+since $\Pi$ has diagonal entries $1/2$ and off-diagonal entries of
+absolute value $1/6$.
+
+Where $DY$ has rank four and $\nabla_H f(Y(u))\ne0$, the vector of signed
+maximal minors of $DY$ in orthonormal coordinates is parallel to
+$\nabla_H f(Y(u))$. Both polynomial vectors have degree four. To see that
+the gradient entries have no common factor, work over
+$\C$. Away from the base locus, vanishing of the gradient forces $[Y]$
+to be one of the nodes $[T^t e_{ij}]$. There every pairing with an edge
+weight $w\in\ker A^t$ such that $w_{ij}=0$ vanishes. On the four indices
+omitting $i$, these pairings include $(u_a-u_b)(u_c-u_d)$ for each partition
+into two pairs. If no three of the four coordinates agree, some partition
+has both differences nonzero. Thus each nodal inverse image is contained
+in a finite union of codimension-two linear loci in $U_{\C}$. The affine
+base locus consists of five lines, so the common gradient zero set has
+codimension at least two. Primitivity and equality of degrees now make
+the proportionality constant independent of $u$.
+
+Evaluate at $u=(1,1,-1,-1,0)$. For $r\in U$, differentiating $b$ and
+projecting gives
+\[
+ |DY(u)r|^2=|u|^2|r|^2+\frac76(u\cdot r)^2
+                    -\frac{10}{3}\sum_i u_i^2 r_i^2.
+\]
+Here $A^t Db(u)r=-2(u_i r_i)_i$. The eigenvalues on the two within-pair
+differences, on $u$, and on $(1,1,1,1,-4)$ are $2/3,2/3,16/3,10/3$,
+giving $J_4Y(u)=8\sqrt{10}/9$. Deleting vertex $5$ from a pentagon
+leaves a spanning path on the other four vertices. If it contains $k$
+of the two same-sign edges, the pairing with $b(u)$ is $4k-4$. Four
+of the twelve paths contain both edges, and their four complements
+contain neither. The six column representatives therefore give four
+entries of absolute value $4$ and two zeros in $T^t b(u)$. Projecting
+$3(Y_i(u)^2)_i$ to $H$ gives length $8/\sqrt3$. We conclude that
+\begin{equation}\label{eq:segre-jacobian}
+ J_4Y=\frac{\sqrt{30}}9\,|\nabla_H f(Y)|.
+\end{equation}
+
+On the real projective opens where $[Y]$ is an isomorphism, quadratic
+homogeneity gives two affine preimages $\pm u$ for exactly one of each
+pair $y,-y$. The omitted sets have lower dimension on both cones. For the
+even weight $e^{-3|y|^2}$ the factor of two in the area formula cancels this
+restriction to one half. Using \eqref{eq:segre-jacobian} and then radial
+coordinates on $Z$ gives
+\begin{align*}
+ I:=\int_U e^{-Q(u)}\,\dd u
+ &=\frac9{\sqrt{30}}\int_{Z_{\mathrm{reg}}}
+      \frac{e^{-3|y|^2}}{|\nabla_H f(y)|}\,\dd\mathcal H^4(y)\\
+ &=\frac3{2\sqrt{30}}\int_{L_{\mathrm{reg}}}
+      \frac{\dd\mathcal H^3}{|\nabla_{S(H)}f|}
+   =\frac{4\pi^2}{\sqrt5}\,d.
+\end{align*}
+The radial factor is $\int_0^\infty r e^{-3r^2}\,\dd r=1/6$. Radial
+integration on $U$ similarly gives $4I=\int_{S(U)}Q^{-1}\,\dd\sigma$,
+since $Q$ is homogeneous of degree four. Both radial steps apply to
+nonnegative integrands by Tonelli's theorem. This proves
+\eqref{eq:spherical-density}.
+\end{proof}
+
+\begin{corollary}\label{cor:corner}
+Near zero, $f_G(x)=d-\tfrac5{12}|x|+O(x^2)$.
+\end{corollary}
+
+\begin{proof}
+Return to one of the twenty critical points and use $G$ itself in the
+Morse calculation. Its quadratic term in orthonormal tangent coordinates
+is $3(|s|^2-|t|^2)$. We can make this expression exact by a coordinate
+change tangent to the identity. With $u=3|s|^2$, $v=3|t|^2$, the angular
+average of the probability element is $W(u,v)\,\dd u\,\dd v$, where
+\[
+ W(0,0)=\frac{\pi^2}{9\,\mathrm{vol}(S^4)}.
+\]
+Indeed each polar area contributes $\pi/3$ at the origin. The cutoff
+equals one there. The average is smooth up to the axes, since averaging
+over the two circles leaves only even powers of each radius in the
+Taylor expansion, to any order.
+
+The integral $\int_{\max(0,-x)}^\infty W(x+v,v)\,\dd v$ has bounded
+one-sided second derivatives. Its right derivative minus its left
+derivative at zero is $-W(0,0)$, from the lower limit. The regular
+part is smooth. Summing over the twenty points gives a jump of $-5/6$,
+and the density is even.
+\end{proof}
+
+\section{The absolute residue period}\label{sec:residue}
+
+Use the Euclidean volume form $\mathrm{vol}_U$ with orientation given by
+$(e_1-e_5,\ldots,e_4-e_5)$. Its coefficient in this frame is $\sqrt5$.
+Let $\Omega=\iota_{\mathrm{Euler}}\mathrm{vol}_U$ on $U_{\C}$. The
+horizontal form $\eta=\Omega/Q$ has degree zero and descends to a rational
+three-form on $\Pj(U_{\C})$.
+
+\begin{proposition}\label{prop:absolute-residue}
+Blow up the five points $[a_i]$ in $\Pj(U_{\C})$ to obtain $B$, and let
+$S$ be the strict transform of $Q=0$. Then $S$ is a smooth K3 surface,
+$B(\R)$ is disjoint from $S$, and the pullback of $\eta$ has divisor $-S$.
+The residue $\omega=\Res_S\eta$ is a nowhere vanishing algebraic two-form.
+\end{proposition}
+
+\begin{proof}
+By \eqref{eq:quartic-sum-of-squares} the real projective zeros are exactly
+the frame points. At each point the base quadrics have differential of
+rank three. Consequently $Q$ has a positive definite quadratic term in
+real local coordinates and the complex point is an ordinary double point.
+In the pencil $\lambda p_4+\mu p_2^2=0$ this is the member $t_4$ with
+$(\lambda:\mu)=(20:-13)$. The five points are the entire complex singular
+locus \cite[Proposition~3.1]{Hashimoto}.
+
+In a blowup chart $z=(r,rv_1,rv_2)$ the volume Jacobian has a factor $r^2$.
+The local equation of $Q=0$ also has a factor $r^2$, and its strict
+transform meets the exceptional plane in the smooth conic of the
+quadratic term. This proves smoothness along the exceptional planes
+and shows $\operatorname{div}_B(\eta)=-S$, since $\Omega$ trivializes
+$K_{\Pj(U_{\C})}(4)$. The positive definite tangent cones give conics
+with empty real loci. Away from the exceptional planes the real zeros
+have already been excluded, so $S(\R)=\varnothing$. The residue is
+nowhere vanishing by the local simple-pole formula. Also
+$H^1(S,\mathcal O_S)=0$ by the sequence for $\mathcal O_B(-S)=K_B$ and Serre duality,
+using $H^j(B,\mathcal O_B)=0$ for $j>0$ as for projective space. This
+sequence gives connectedness as well. Thus $S$ is K3. The five exceptional
+conics are its $(-2)$-curves over the nodes, since the normal bundle of
+each exceptional plane restricts to degree $-2$ on its conic. This is
+the minimal resolution, and \cite[Theorem~4.15, $t_4$ entry]{Hashimoto}
+identifies $T(S)=\NS(S)^\perp$ with the lattice $\diag(6,20)$.
+\end{proof}
+
+Orient $M=B(\R)$ by the nonvanishing form $\eta$. Off the exceptional
+planes this is the orientation induced by $\Omega/Q$ on the real
+projective space. The radial vector first convention gives
+$\Omega|_{S(U)}=\dd\sigma$ as an oriented form. The antipodal quotient
+is two-to-one and preserves the orientation locally. The exceptional
+planes have measure zero in $M$, so \eqref{eq:spherical-density} gives
+\begin{equation}\label{eq:real-complement-period}
+ \int_M\eta=\frac12\int_{S(U)}\frac{\dd\sigma}{Q(u)}
+          =\frac{8\pi^2}{\sqrt5}\,d.
+\end{equation}
+
+The blowup gives $H_3(B,\Z)=0$. Indeed a point blowup replaces a ball
+by a neighborhood retracting onto $\Pj^2(\C)$, with common boundary
+$S^5$, so Mayer--Vietoris preserves third homology. The relative homology
+sequence for $(B,B\setminus S)$ and the complex-oriented Thom
+isomorphism give the exact sequence
+\[
+ H_4(B,\Z)\longrightarrow H_2(S,\Z)
+ \xrightarrow{\ \mathrm{tube}\ }H_3(B\setminus S,\Z)\longrightarrow 0.
+\]
+Choose $\beta\in H_2(S,\Z)$ by $\mathrm{tube}(\beta)=[M]$, where the
+tube has counterclockwise normal circles for the complex orientation.
+Equivalently, $\beta$ is the intersection with $S$ of an oriented
+four-chain in $B$ with boundary $M$, using transverse representatives.
+Changing the chain adds an intersection with an ambient four-cycle.
+The group $H_4(B,\Z)$ is generated by the class of a plane avoiding the
+five points and the classes of the five exceptional planes. The ambiguity
+is therefore algebraic. In particular
+the intersection functional $\beta|_{T(S)}\in T(S)^*$ is well defined.
+It is anti-invariant under complex conjugation, which fixes $M$ pointwise
+and reverses the orientation of the normal circles.
+
+In a local normal coordinate $z$, the residue convention is
+$\eta=(\dd z/z)\wedge\widetilde\omega$ modulo regular terms, with
+$\widetilde\omega|_S=\omega$. Integration on the oriented tube gives
+$\int_M\eta=2\pi\ii\int_\beta\omega$. The period is nonzero by
+positivity in \eqref{eq:real-complement-period}. Combining the two
+equalities yields
+\begin{equation}\label{eq:absolute-real-period}
+ d=\frac{\ii\sqrt5}{4\pi}\int_\beta\omega.
+\end{equation}

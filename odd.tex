@@ -1,0 +1,212 @@
+\section{The differential at odd primes}\label{sec:odd}
+
+The two maps to the Kummer surface have degree two. At an odd prime
+we can therefore compare integral differentials in a common function
+field. The choice of model matters at five. In the six Segre coordinates
+the residue acquires a factor of $\sqrt{5}$, and the resulting form
+stays integral even above the singular points of the special fibres.
+
+\begin{proposition}\label{prop:odd-valuations}
+At every place above an odd prime $p$, with $v_p(p)=1$, we have
+\[
+ v_p(c_{13})=v_p(c_{25})=-\tfrac12 v_p(5).
+\]
+\end{proposition}
+
+\subsection*{The residue in six coordinates}
+
+Write $e_j$ for the elementary symmetric functions of $y_1,\ldots,y_6$.
+We use the projective model
+\[
+ S'=\{e_1=e_2=e_3=0\}\subset\Pj^5.
+\]
+In characteristic zero this is the quadric section of the Segre cubic
+in Dolgachev's construction \cite[\S3, Example~4]{odd-Dolgachev}.
+The quadratic parametrization $Y$ satisfies $\sum_i Y_i^2=Q/3$,
+so the quadric pulls back to the five-nodal member $t_4=(20:-13)$
+of Hashimoto's pencil (Proposition~3.1 of \cite{Hashimoto}).
+The quadric misses the ten nodes of the cubic, and $Y$ identifies
+dense opens of the two surfaces.
+The smooth complete intersection of degrees two and three in $\Pj^4$
+is a K3 surface, so the birational identification with $S$ extends
+to an isomorphism by minimality.
+
+Eliminate $y_6$ on $H=\{e_1=0\}$, put
+$V=\dd y_1\wedge\cdots\wedge\dd y_5$, and denote the radial field
+by $E$. With either choice of residue order we have, up to sign,
+\begin{equation}\label{eq:odd-residue}
+ \omega'=\Res_{S'}\frac{\iota_E V}{e_2e_3}
+         =\pm\sqrt{5}\,\omega .
+\end{equation}
+To compute the factor, put $F=\sum_i y_i^3$ and
+$\rho=\Res_{F=0}(\mathrm{vol}_H/F)$, using Euclidean volume.
+The Jacobian formula for $Y$ gives
+$Y^*\rho=\pm(\sqrt{30}/9)\,\mathrm{vol}_U$.
+Indeed the square of the ratio is $30/81$ on a Zariski dense real
+open, so the ratio is constant in the function field.
+Since $Y$ is quadratic, its differential sends the radial field on
+$U$ to $2E$. Thus
+\[
+ Y^*\left(\frac{\iota_E\rho}{\sum_i y_i^2}\right)
+ =\pm\frac{\sqrt{30}}9\cdot\frac12\cdot 3\,\eta .
+\]
+On $H$ we have $\mathrm{vol}_H=\pm\sqrt6\,V$, $F=3e_3$ and
+$\sum_i y_i^2=-2e_2$. Taking the remaining residue gives
+$\pm(\sqrt6/6)\omega'$ on the cubic side and
+$\pm(\sqrt{30}/6)\omega$ on the quartic side.
+
+\subsection*{The fibres at three and five}
+
+On $e_1=e_2=0$ the Jacobian rows are $(1)$, $(-y_i)$ and $(y_i^2)$.
+Rank drops precisely when there are at most two coordinate values.
+A nonzero constant vector would require characteristic three, where
+$\binom63$ is nonzero. For two distinct values $a,b$ with multiplicities
+$m,n$ the first two power sums give
+\[
+ ma+nb=ma^2+nb^2=0.
+\]
+The determinant $b-a$ forces $ma=nb=0$. Thus at least one multiplicity
+vanishes in the field, which rules out characteristic zero and all
+primes greater than five. In odd characteristic the complete
+list, up to permutation and scaling, is
+\[
+ \begin{array}{c|c}
+ p=5 &(1,1,1,1,1,0)\\
+ p=3 &(1,1,1,-1,-1,-1).
+ \end{array}
+\]
+Indeed at five the singleton must be zero and $e_3=\binom53=0$
+after scaling. At three both multiplicities must be three and
+$e_3=a^3+b^3$. Every component has dimension
+at least two, hence meets the locus of full rank. The fibres are
+complete intersections of dimension two, so the equations form a
+flat relative complete intersection over the valuation ring.
+
+At each listed point the first two equations cut out a smooth
+threefold. At five the tangent vectors have last entry zero and
+first five entries of sum zero, modulo the radial line. The gradient
+of $e_3+e_2$ vanishes at the point and restricts along the constraints
+to $(y_i^2-y_i)$. Differentiating along the tangent space gives the
+ordinary dot product on the five entries. Its radical before taking
+the quotient is exactly the constant line. Thus the quadratic part
+has rank three.
+
+At three the entries of a tangent vector sum to zero in each triple,
+again modulo the radial line. Using $e_3-e_1$ to make the gradient
+vanish gives the diagonal Hessian $(2y_i)$ on these vectors.
+Each triple contributes rank one, leaving a one-dimensional radical
+in the quotient. The arc $(1,1,1,b,b,b)$ through $b=-1$ lies on the
+constraints and is tangent to this radical. Along it $e_3=(1+b)^3$.
+
+After a finite extension of the local field, the completed equation
+on the smooth threefold and its relative residue take the form
+\begin{equation}\label{eq:odd-local}
+ xy=\prod_{j=1}^{m}(z-a_j),\qquad
+ \omega'=u\,\frac{\dd x\wedge\dd z}{x},
+\end{equation}
+where $u$ is a unit, the $a_j$ lie in the maximal ideal of the
+valuation ring, and $m=2$ at five and $m=3$ at three.
+Indeed choose a nondegenerate binary part modulo $p$. Its invertible
+Hessian lets us solve the two critical equations for those variables
+as formal series in $z$ over the valuation ring. Translate by this
+solution. The terms involving the two translated variables
+now form an invertible binary quadratic form with power series
+coefficients. Diagonalization and square roots of units split it
+as $xy$ after extending the residue field, since $2$ is invertible.
+The change of variables has invertible linear part. The remaining
+series in $z$ has order two modulo the maximal ideal at five.
+At three, on the special fibre, both split variables vanish to
+order at least two on the arc above, while $z$ has order one.
+The product $xy$ cannot affect the cubic term, so the order is
+three. Weierstrass preparation, absorption of a unit into $x$ and
+splitting the resulting polynomial give \eqref{eq:odd-local}.
+The residue formula follows by adjunction, since all coordinate
+Jacobians are units.
+
+\subsection*{Comparison in the common field}
+
+\begin{proof}[Proof of Proposition~\ref{prop:odd-valuations}]
+Fix $ab=13$ or $25$ and write $A=E_a\times E_b$. Work over a
+sufficiently large finite extension $L$ of $\Q_p$ containing the
+data of the maps and the local splittings above. Both elliptic curves
+acquire good reduction after enlarging $L$. Indeed their CM
+$j$-invariants are integral. For a Legendre parameter $\lambda$,
+\[
+ j=256\,\frac{(1-\lambda+\lambda^2)^3}{\lambda^2(1-\lambda)^2}
+\]
+would have negative valuation if $\lambda$ had negative valuation
+or either $\lambda$ or $1-\lambda$ had positive valuation.
+Thus the Legendre discriminant is a unit. By weight twelve the
+discriminant-one differentials differ from the good model generators
+by units. In particular $\nu_a\wedge\nu_b$ generates the relative
+canonical bundle of the product model.
+
+Take a compositum of $L(S')$ and $L(A)$ over $L(K)$ using the two
+maps of Section~\ref{sec:cm}. Its degree over either field is at most
+two. By \eqref{eq:odd-residue}, in this field we have
+\begin{equation}\label{eq:odd-comparison}
+ \omega'=\pm\sqrt5\,c_{ab}\,\nu_a\wedge\nu_b .
+\end{equation}
+We evaluate both sides at a valuation from each model in turn.
+
+Start at the generic point of a special fibre component of either
+model. The model is smooth there. Lift a separating transcendence
+basis of the component's function field to elements $s,t$ of the
+local ring. Then $\dd s,\dd t$ form a basis of relative differentials
+there, by reduction to the residue field. The dual $L$-derivations
+preserve the valuation ring and are continuous since they kill the
+uniformizer $\pi$ of $L$. Complete and extend the valuation to the
+compositum. The resulting extension of complete fields has degree
+at most two. Both derivations still preserve the valuation ring.
+In the unramified case differentiate a lifted separable residue
+equation with unit derivative. In the ramified quadratic case the
+ring is generated by $\xi$ with $\xi^2=\pi u$ for a unit $u$, and
+$\partial\xi=\xi\,\partial u/(2u)$. These cases exhaust the
+possibilities by the square classes of units in odd residue
+characteristic. Thus evaluation on the two continuous derivations
+is integral for wedges of differentials of integral elements and
+is a unit for a generator on the starting model.
+
+Properness gives a centre on the other model. At a smooth centre
+its relative form is integral by adjunction or good reduction.
+Suppose the centre is a singular point of $S'$. The parameters there
+specialize to zero, so the formal changes in \eqref{eq:odd-local}
+converge in the completed valuation ring and the continuous
+derivations obey the chain rule. The matrix of their values on
+$x,y,z$ has rank two. Indeed the original affine coordinates
+generate $L(S')$, over which the compositum is separable algebraic.
+The derivations are independent on the compositum by their values
+on $s,t$, and the smooth constraints and invertible coordinate
+changes preserve this rank. If $x=0$, then $z=a_j$ for some $j$,
+so both $\dd x$ and $\dd z$ vanish on the derivations. If $x\ne0$
+and $z=a_j$, then $y=0$ and both $\dd y$ and $\dd z$ vanish.
+Either case contradicts rank two.
+
+We can now divide in the valuation field. If $w=(z-a_1)/x$ is
+integral, the form $\dd x\wedge\dd z/x$ equals $\dd x\wedge\dd w$.
+Otherwise $x'=x/(z-a_1)$ is integral and
+\[
+ x'y=\prod_{j>1}(z-a_j),\qquad
+ \frac{\dd x\wedge\dd z}{x}=\frac{\dd x'\wedge\dd z}{x'} .
+\]
+Repeat until the first case applies or only $xy=z-a_m$ remains,
+when the form is $\dd x\wedge\dd y$. This proves integrality at
+every possible centre.
+
+Starting on $S'$, the left side of \eqref{eq:odd-comparison} is a
+unit and the elliptic wedge is integral, so $v_p(\sqrt5\,c_{ab})\le0$.
+Starting on $A$, the wedge is a unit and $\omega'$ is integral,
+so $v_p(\sqrt5\,c_{ab})\ge0$. This proves the proposition.
+\end{proof}
+
+By Section~\ref{sec:cm}, $(c_{13}c_{25})^{12}$ is rational and
+$128^{12}\alpha^{24}=|(c_{13}c_{25})^{12}|$.
+Proposition~\ref{prop:odd-valuations} gives this rational number
+valuation $-12$ at five and zero at every other odd prime. Hence
+\begin{equation}\label{eq:odd-power-of-two}
+ R=\left(\frac dD\right)^{24}
+   =640^{12}\alpha^{24}
+   =5^{12}\bigl|(c_{13}c_{25})^{12}\bigr|
+   =2^k,\qquad k\in\Z .
+\end{equation}
+The argument allows negative exponents.

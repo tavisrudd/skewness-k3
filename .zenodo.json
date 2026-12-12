@@ -1,0 +1,27 @@
+{
+  "title": "A K3 Period for the Density of Sample Skewness at Zero",
+  "description": "How often do six independent observations from the same nondegenerate normal distribution give a sample with almost no skewness? We evaluate the continuous density at zero of G = m₃/m₂^(3/2), with divisor six in both central sample moments. Its value is the positive fourth root of the product of Γ(a/120) raised to the Kronecker symbol (−120/a), for 1 ≤ a ≤ 119, divided by √640. We express the density as a period of a K3 surface and determine the cycle by five linking numbers. A comparison with elliptic curves with complex multiplication and an integral calculation at the odd primes reduce the remaining normalization to a power of two. Independent rational enclosures isolate that power.",
+  "creators": [
+    {
+      "name": "Rudd, Tavis",
+      "orcid": "0009-0003-6405-3275",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": [
+    "sample skewness",
+    "normal samples",
+    "K3 surfaces",
+    "periods",
+    "complex multiplication",
+    "Chowla-Selberg formula",
+    "Segre cubic",
+    "Gamma function products",
+    "exact special values"
+  ],
+  "notes": "Correspondence: tavis@damnsimple.com"
+}

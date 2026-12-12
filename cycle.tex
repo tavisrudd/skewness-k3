@@ -1,0 +1,381 @@
+\section{The real cycle in the transcendental lattice}\label{sec:cycle}
+
+Identify homology and cohomology in degree two by Poincar\'e duality.
+Write \(T(S)=\NS(S)^\perp\) in \(H^2(S,\Z)\) and let \(\operatorname{pr}_T\)
+denote orthogonal projection over \(\Q\).  With \(p_j=\sum_i u_i^j\) on
+\(U=\{p_1=0\}\), the equation of the quartic is \(20p_4-13p_2^2=0\).
+This is the fibre \(t_4=(20:-13)\) of Hashimoto's pencil.  By
+\cite[(3.1), Proposition~3.1 and Theorem~4.15]{Hashimoto}, its minimal resolution
+\(S\) has transcendental lattice \(\diag(6,20)\).  Let \(e_6,e_{20}\)
+be an orthogonal basis indexed by the squares of its vectors.
+
+\begin{proposition}\label{prop:real-cycle}
+The tube class of Section~\ref{sec:residue} satisfies
+\[
+  \operatorname{pr}_T\beta=\pm\tfrac12 e_6,\qquad
+  d=\frac{\sqrt5}{8\pi}\left|\int_{e_6}\omega\right|.
+\]
+Complex conjugation negates \(e_6\) and fixes \(e_{20}\).
+\end{proposition}
+
+We compute the square of the projection by moving the quartic between
+two singular fibres.  At the double quadric the real locus of the ambient
+space detects the difference of the two rulings.  At the other end each
+of the five nodes contributes a linking number of absolute value one.
+
+\begin{proof}
+Consider the surfaces in \(\Pj(U_{\C})\)
+\[
+ X_t=\{p_2^2-tp_4=0\},\qquad 0<t<t_*=\frac{20}{13}.
+\]
+The defining polynomial is positive on nonzero real vectors by
+nonnegativity at \(t_*\).  At a singular point the five coordinates
+would solve the same cubic \(t u_i^3-p_2u_i=\text{constant}\).
+Two distinct values give a real point up to scaling by \(p_1=0\).
+For three values their sum and their multiplicity-weighted sum both
+vanish.  These real relations are independent since the multiplicities
+sum to five.  Again the point would be real, so the pencil is smooth
+on this interval.
+
+Orient \(M_0=\Pj(U_{\R})\) by \(\Omega/(p_2^2-tp_4)\).
+Intersect an integral four-chain bounding \(M_0\) in \(\Pj^3\) with
+\(X_t\) to obtain \(b_t\).  Such a chain exists since \(H_3(\Pj^3,\Z)=0\).
+Changing it adds a multiple of the hyperplane class \(H\), since a plane
+generates \(H_4(\Pj^3,\Z)\).  Thus
+\[
+ b_t^\circ=b_t-\tfrac14(b_t\cdot H)H
+\]
+is well defined and flat.  Indeed, on compact subintervals an ambient
+isotopy carrying the fibres to one another can be fixed near \(M_0\).
+
+\emph{The double quadric.}
+Set \(t=s^2\) and in the total space of \(\mathcal O_{\Pj^3}(2)\) take
+\[
+ p_2=sw,\qquad w^2=p_4 .
+\]
+The second equation is finite over \(\Pj^3\), so the family is proper.
+For \(s\ne0\) the projection identifies the fibre with \(X_t\).  At zero
+we get the double cover \(\pi\) of the quadric \(R_0=\{p_2=0\}\) branched
+along \(p_4=0\).  Dependence of \(\dd p_4,\dd p_2\) on \(U_{\C}\) there
+would again give a cubic without quadratic term and hence a real point
+on \(R_0\).  The branch curve is smooth, and the fibre Jacobian has full
+rank throughout the central fibre.  Thus the family is smooth near zero.
+
+Take the bounding chain transverse to \(R_0\) and its branch curve on
+every face, relative to the boundary.  Its intersection with \(R_0\)
+represents a class \(\gamma=(a,b)\) in ruling coordinates.  The tube
+sequence identifies
+\[
+ H_2(R_0,\Z)/\Z(1,1)\ \simeq\ H_3(\Pj^3\setminus R_0,\Z),
+ \qquad [\gamma]\longmapsto\pm[M_0].
+\]
+In fact the complement retracts onto \(M_0\).  Normalize \(p_2=1\)
+up to sign and write \(u=x+\ii y\), so \(x\perp y\) and
+\(|x|^2=1+|y|^2\).  Shrink \(y\) to zero, keeping the direction of
+\(x\) fixed and adjusting its length.  Hence \(a-b=\pm1\).
+
+In the smooth family \(b_t\) specializes to \(\pi^*\gamma\).
+Indeed, on the central fibre the differential of the projection has
+image tangent to \(R_0\) off the branch and tangent to the branch curve
+over it.  Our two transversality conditions therefore make the inverse
+images of the chain a cobordism in a local trivialization, with internal
+faces cancelling.  This gives the full pullback, and \(H\) specializes
+to \(\pi^*(1,1)\).  The ruling pairing is hyperbolic, so
+\[
+ (b_t^\circ)^2
+ =2\left(\frac{a-b}{2},\frac{b-a}{2}\right)^2=-1 .
+\]
+
+\emph{The five nodes.}
+At one node the real analytic Morse lemma with parameter, followed by
+complexification, puts the nearby fibre in the form
+\[
+ z_1^2+z_2^2+z_3^2=-\epsilon,\qquad \epsilon>0,\qquad M_0=\R^3
+\]
+locally.  The critical value is positive by positivity of the polynomial
+and tends to zero.  The vanishing sphere \(\delta_i\) bounds the ball
+\(\ii\{y\in\R^3:|y|\le\sqrt\epsilon\}\), which meets \(M_0\) transversely
+once, at its centre.  Intersect the ball with the bounding four-chain.
+The signed boundary count of this intersection gives
+\(b_t\cdot\delta_i=\pm1\), since intersecting the chain with the sphere
+computes the pairing on \(X_t\).  A hyperplane missing the node balls
+gives \(H\cdot\delta_i=0\).  The five spheres are disjoint and each has
+square \(-2\), since multiplication by \(\ii\) identifies its tangent
+bundle with its normal bundle with reversed orientation.  Thus
+\begin{equation}\label{eq:cycle-square}
+ \left(\operatorname{pr}_{\langle H,\delta_1,\ldots,\delta_5\rangle^\perp}
+ b_t\right)^2
+ =-1-\sum_{i=1}^5\frac{(b_t^\circ\cdot\delta_i)^2}{-2}
+ =\frac32 .
+\end{equation}
+
+\emph{Passage to the resolution.}
+Write \(E_i\) for the exceptional curves on \(S\) and \(H\) also for
+the pullback of a hyperplane.  Each node link is \(\R\Pj^3\), a rational
+homology sphere.  On both the smoothing and the resolution, Mayer--Vietoris
+therefore splits rational second homology into the homology of the common
+exterior and five local lines.  The local pieces retract onto the
+\(\delta_i\) on one side and the \(E_i\) on the other.  Disjoint supports
+give orthogonality, and the exterior identification preserves the pairing
+and \(H\).
+
+To compare the two classes, blow down a chain bounding \(M\) in \(B\).
+Its boundary has degree one on \(M_0\) by the orientation off the
+exceptional planes.  Correct it to the chosen fundamental chain by a
+chain in \(M_0\).  Represent any exterior two-cycle away from the
+boundary collar.  The compact exterior on the limiting quartic misses
+\(M_0\), so a small isotopy to the nearby fibre avoids \(M_0\) throughout.
+The intersection number with the blown-down chain is constant under
+this isotopy and the correction contributes zero.  At the limit the
+intersection is the one upstairs with the chain bounding \(M\).
+This compares all exterior pairings up to the tube sign and the
+hyperplane ambiguity.  By \eqref{eq:cycle-square},
+\[
+ v=\operatorname{pr}_{\langle H,E_1,\ldots,E_5\rangle^\perp}\beta
+ \qquad\text{satisfies}\qquad v^2=\tfrac32 .
+\]
+
+\emph{The invariant subspace.}
+Even coordinate permutations preserve the oriented \(M\), and the
+ambient ambiguity lies in the span of \(H,E_1,\ldots,E_5\).
+Thus \(A_5\) fixes \(v\).  It fixes \(T(S)\) pointwise since it fixes
+the residue and the period line and its conjugate span \(T(S)_{\C}\).
+We show that \(H,\sum_i E_i\) account for all remaining invariants.
+
+In the six coordinates of the quadratic map \(Y\), the surface is
+\(\{\sum y_i=\sum y_i^2=\sum y_i^3=0\}\) in \(\Pj^5\).
+Indeed, the Jacobian criterion would force at most two coordinate values
+at a singular point, impossible by the first two equations.  This smooth
+complete intersection is a K3 surface by adjunction and the Lefschetz
+hyperplane theorem.  The pullback of the quadric on the resolved
+threefold is \(S\), since the quartic has multiplicity two at each base
+point.  The map is birational there by birationality onto the Segre
+cubic and smoothness of the cubic at the generic point of the section.
+Minimality thus identifies the two K3 surfaces.
+
+The map \(Y\) carries the \(A_5\)-action to the permutation action on
+the six pentagons.  This action is transitive, hence faithful and even
+by simplicity of \(A_5\).  It remains faithful on the surface since the
+surface spans the hyperplane and the permutation action there is
+projectively faithful.  Nonidentity elements have isolated reduced fixed
+points by local linearization and determinant one on tangent spaces.
+For an involution of type \(2^2 1^2\) the constant-on-cycles space gives
+six points by B\'ezout, and the \(-1\) eigenspace gives two by the
+quadric.  An element of order three acts by two triples since a
+pentagon stabilizer has order ten.  The constant-on-cycles space gives
+no points and each primitive cube-root eigenspace gives three by the
+cubic.  For a
+five-cycle only the four primitive fifth-root eigenlines contribute,
+each satisfying all three equations.  By topological Lefschetz and
+averaging, the invariant dimension in degree two is
+\[
+ \frac{24+15\cdot8+20\cdot6+24\cdot4}{60}-2=4 .
+\]
+Consequently \(v=\operatorname{pr}_T\beta\).
+
+The dual coordinates \(m=\beta\cdot e_6\), \(n=\beta\cdot e_{20}\)
+are integers.  The equation \(m^2/6+n^2/20=3/2\) gives
+\(10m^2+3n^2=90\).  Thus \(3\mid m\), \(|m|\le3\), and \(m=0\)
+would require \(n^2=30\).  Hence \((m,n)=(\pm3,0)\).
+The formula for \(d\) now follows from Section~\ref{sec:residue}, since
+\(\omega\) pairs trivially with divisor classes.  Conjugation fixes
+\(M\) pointwise and reverses the normal circle, so the projection of
+\(\beta\) is anti-invariant.  Conjugation exchanges the two Hodge lines
+in \(T(S)_{\C}\), giving the other axis eigenvalue \(+1\).
+\end{proof}
+
+\section{Complex multiplication and the differential scale}\label{sec:cm}
+
+Put \(\alpha=d/P^{1/4}\).  The lattice determines a product of two
+elliptic curves with complex multiplication.  A second decomposition
+of the same abelian surface brings all four ideal classes into the
+period calculation.  This lets us use Chowla--Selberg with its exact
+constant.
+
+Let \(K_0=\Q(\sqrt{-30})\), with ring of integers
+\(\mathcal O=\Z[\sqrt{-30}]\) and discriminant \(-120\).  The reduced
+primitive positive forms of this discriminant are
+\([a,0,30/a]\) for \(a=1,2,3,5\).  Indeed \(a\le\sqrt{40}\),
+and \(b\) even with \(|b|\le a\) and \(4a\mid120+b^2\) forces \(b=0\).
+For these four indices write
+\[
+ \tau_a=\frac{\ii\sqrt{30}}a,\qquad y_a=\operatorname{Im}\tau_a,
+ \qquad \Omega_a=2\pi\eta_{\mathrm{Ded}}(\tau_a)^2>0 ,
+\]
+where \(\eta_{\mathrm{Ded}}\) is the Dedekind eta function.  From now on
+\(E_a\) denotes the elliptic curve with invariant differential \(\nu_a\)
+whose period lattice is \(\Omega_a(\Z+\tau_a\Z)\).  Its Weierstrass
+discriminant is
+\[
+ g_2^3-27g_3^2
+ =\Omega_a^{-12}(2\pi)^{12}\eta_{\mathrm{Ded}}(\tau_a)^{24}=1 .
+\]
+Since \(j(\tau_a)\) is algebraic by complex multiplication, both
+invariants are algebraic.  We take the model
+\(y^2=4x^3-g_2x-g_3\) with \(\nu_a=\dd x/y\).
+
+\subsection*{Two products and one Kummer surface}
+
+Choose the orientation of the basis of \(T(S)\) given by the period.
+Its Gram matrix corresponds to the binary form \([3,0,10]\).
+The Shioda--Mitani parameters are \(\ii\sqrt{30}/3,\ii\sqrt{30}\)
+\cite[\S3]{cyc-SM}, so \(A_{13}=E_1\times E_3\) has this oriented
+transcendental lattice.  The Shioda--Inose construction and classification
+\cite[Theorems~2 and~4]{cyc-SI} give a rational map \(f\) of degree
+two from \(S\) to \(K=\operatorname{Km}(A_{13})\), the minimal
+resolution of \(A_{13}/\{\pm1\}\).  Write \(g_{13}\) for the degree-two
+rational map to \(K\) induced by the quotient.  For these conventions see
+\cite[\S3, (4) and Theorems~5--7]{cyc-fields} and
+\cite[\S2]{cyc-sandwich}.  In particular \(T(K)=T(A_{13})(2)\),
+where the pairing is multiplied by two.
+
+There is an isomorphism \(A_{25}=E_2\times E_5\simeq A_{13}\).
+Up to homothety the lattices are the ideals
+\(I_a=(a,\sqrt{-30})\).  Addition \(I_2\oplus I_5\to\mathcal O\)
+is split surjective by coprimality and its kernel is isomorphic to
+\[
+ I_2\cap I_5=I_2I_5=(10,\sqrt{-30})
+ =(\sqrt{-30}/3)I_3 .
+\]
+Extending the resulting module isomorphism to \(\C\) gives the torus
+isomorphism, algebraic by projectivity.  Compose it with \(g_{13}\)
+to obtain \(g_{25}\).
+
+All three maps can be taken over \(\overline{\Q}\).
+For the isomorphism spread out its equations and those of its inverse
+and specialize at a closed point of the parameter space over
+\(\overline{\Q}\).  For \(f\), first restrict to nonempty opens on
+which it is finite free of rank two.  Spread out these opens, the map
+and a free basis of the algebra with its multiplication table.
+After shrinking the parameter space the opens remain nonempty and
+the basis relations persist, so specialization preserves degree two.
+
+Scale an algebraic holomorphic two-form \(\kappa\) on \(K\) by
+\(f^*\kappa=\omega\).  Pullbacks through rational maps are taken on
+resolutions, which leave holomorphic two-forms unchanged.  Define
+\(c_{13},c_{25}\in\overline{\Q}^{\,*}\) by
+\begin{equation}\label{eq:cm-differentials}
+ g_{ab}^*\kappa=c_{ab}\,\nu_a\wedge\nu_b,\qquad
+ (a,b)=(1,3),(2,5).
+\end{equation}
+
+\begin{proposition}\label{prop:cm-scale}
+The density and the two differential comparisons satisfy
+\begin{equation}\label{eq:cm-scale}
+ d=\alpha P^{1/4},\qquad
+ \alpha^2=\frac{|c_{13}c_{25}|}{128}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Set \(N=\int_S\omega\wedge\bar\omega\) and \(z_j=\int_{e_j}\omega\)
+for \(j=6,20\).  The inverse Gram matrix gives
+\[
+ \frac{z_6^2}{6}+\frac{z_{20}^2}{20}=0,\qquad
+ N=\frac{|z_6|^2}{6}+\frac{|z_{20}|^2}{20}
+   =\frac{|z_6|^2}{3},
+\]
+since \(\omega\) is isotropic and orthogonal to \(\NS(S)\).
+Proposition~\ref{prop:real-cycle} gives \(d^2=15N/(64\pi^2)\).
+Both maps to \(K\) have degree two, so the integrals of the pullbacks
+of \(\kappa\wedge\bar\kappa\) agree.  As
+\(\int_{E_a}\nu_a\wedge\bar\nu_a=-2\ii y_a\Omega_a^2\), we obtain
+\[
+ N=4|c_{ab}|^2 y_a y_b\Omega_a^2\Omega_b^2 .
+\]
+Taking the geometric mean gives
+\(N=4\sqrt{30}\,|c_{13}c_{25}|\prod_a\Omega_a\).
+
+With \(F(\tau)=\operatorname{Im}(\tau)|\eta_{\mathrm{Ded}}(\tau)|^4\)
+and \(|\mathcal O^*|=2\), the Chowla--Selberg formula
+\cite[p.~110, (2)]{cyc-CS} in the normalization of
+\cite[slides~6--10, (1)]{cyc-Roy} reads
+\[
+ \prod_a\bigl(4\pi\sqrt{120}\,F(\tau_a)\bigr)=P .
+\]
+Indeed, take the positive sixth root of the product formula for
+\(\Delta=\eta_{\mathrm{Ded}}^{24}\) and use
+\(y_a=\sqrt{120}/(2a)\).
+Since \(\prod_a y_a=30\), taking positive square roots gives
+\[
+ \prod_a\Omega_a
+ =\frac{(2\pi)^4P^{1/2}}{(4\pi\sqrt{120})^2\sqrt{30}}
+ =\frac{\pi^2P^{1/2}}{120\sqrt{30}} .
+\]
+Substitution gives \eqref{eq:cm-scale}.
+\end{proof}
+
+\subsection*{Galois descent}
+
+We compare the possible choices of degree-two maps on each fixed
+product.  Ramification of \(2\) limits the ambiguity to a sign.
+Ramification of \(3\) singles out the pairing of the four elliptic
+curves under Galois conjugation.
+
+\begin{proposition}\label{prop:cm-descent}
+Galois conjugation permutes \(c_{13}^{12},c_{25}^{12}\).  In particular
+\begin{equation}\label{eq:cm-rational-power}
+ (c_{13}c_{25})^{12}\in\Q^*,\qquad
+ \alpha^{24}=128^{-12}\left|(c_{13}c_{25})^{12}\right|\in\Q_{>0}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+For \(A=A_{ab}\) and \(g=g_{ab}\) the comparison
+\[
+ \phi=g^*(f^*)^{-1}\colon T(S)_{\Q}\longrightarrow T(A)_{\Q}
+\]
+is a Hodge isometry integral in both directions over \(\Z[1/2]\).
+Indeed, resolving either map by point blowups adds only divisor
+classes.  Pullback and pushforward preserve the integral transcendental
+lattices by the projection formula.  Pullback scales the pairing by
+two and its inverse is half the pushforward, since all three lattices
+have rank two.  By \eqref{eq:cm-differentials},
+\(\phi(\omega)=c_{ab}\nu_a\wedge\nu_b\).
+
+Two comparisons with the same source and target, even through different
+Kummer surfaces, thus differ on the source by a Hodge isometry of
+\(\diag(6,20)\) over \(\Z[1/2]\).  It preserves each isotropic line,
+since these are the two Hodge lines.  Their slopes satisfy
+\(6+20x^2=0\), so the eigenvalues are conjugates in \(K_0\) with
+product one.  They are units away from two by integrality of the
+isometry and its inverse.  The unique prime above two is fixed by
+conjugation, so the two valuations there are equal and sum to zero.
+The eigenvalues therefore belong to \(\mathcal O^*=\{\pm1\}\).
+In particular the two values of \(c_{ab}\) differ at most by sign.
+
+The \(E_a\) represent all complex elliptic curves with endomorphism
+ring \(\mathcal O\).  Indeed the rational span of each such lattice
+is one-dimensional over \(K_0\).  Scaling the lattice into \(K_0\)
+therefore gives a fractional ideal, and the reduced forms above
+enumerate its possible classes.
+All complex isogenies between these algebraic curves are defined over
+\(\overline{\Q}\), since their kernels consist of algebraic torsion
+points and the origin-preserving isomorphisms from the quotients to the targets are
+defined over \(\overline{\Q}\).  This applies to endomorphisms as well.
+Thus \(\Gal(\overline{\Q}/\Q)\) permutes the classes and preserves
+the relation of admitting an isogeny of degree three.
+
+An inclusion of ideals of index three, up to homothety, amounts to
+multiplication by the unique prime \(I_3\) over three.  Since
+\(I_a^2=(a)\) and \(I_2I_5\) is homothetic to \(I_3\), this relation
+pairs \(1\) with \(3\) and \(2\) with \(5\).  Hence Galois preserves
+the two unordered pairs as a set.
+
+Finally \(S\) is defined over \(\Q\), and the Euclidean volume in the
+residue defining \(\omega\) has coefficient \(\pm\sqrt5\) in the
+rational frame \(e_i-e_5\) of \(U\).  Thus \(\sigma(\omega)=\pm\omega\).
+Identify each conjugate elliptic curve with its representative.
+The corresponding differentials differ by twelfth roots of unity
+because both have discriminant one and the discriminant has weight
+twelve.  Apply \(\sigma\) to the algebraic maps and their differential
+identities and reorder the factors if necessary, introducing only a
+sign.  Comparing the resulting maps over \(\C\) with the chosen maps
+on that product gives
+\[
+ \sigma(c_{ab})=\xi\,c_{\sigma(ab)},\qquad \xi^{12}=1 ,
+\]
+where \(\sigma(ab)\) denotes the reordered pair.  The product of the
+twelfth powers is therefore rational, and \eqref{eq:cm-scale} gives
+\eqref{eq:cm-rational-power}.
+\end{proof}

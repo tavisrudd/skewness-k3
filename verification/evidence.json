@@ -1,0 +1,13 @@
+{
+  "schema": "skewness-k3-evidence-v1",
+  "evidence": {
+    "central-intervals": {
+      "role": "Encloses the spherical integral, the Gamma prediction and their ratio to the 24th power using the stated analytic inequalities. The geometric and arithmetic reductions are separate mathematical arguments.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "sha256sum -c verification/SHA256SUMS",
+        "python3 verification/bound.py --check"
+      ]
+    }
+  }
+}

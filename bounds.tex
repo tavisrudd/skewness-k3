@@ -1,0 +1,120 @@
+\section{Isolating one power of two}\label{sec:bounds}
+
+We have two expressions to estimate independently. The sphere integral for
+$d$ has an integrable singularity in each of ten directions. We keep the
+first forty terms of a geometric series and bound the rest in caps about
+those directions. For $D$ the rapidly convergent product for the Dedekind
+eta function suffices.
+
+\begin{lemma}\label{lem:intervals}\evidence{central-intervals}
+The following bounds hold.
+\[
+ \begin{aligned}
+ 0.6876642097&\le d\le 0.6909782901,\\
+ 0.6891004201&\le D\le 0.6891011628,\\
+ 0.951&<(d/D)^{24}<1.068 .
+ \end{aligned}
+\]
+\end{lemma}
+
+\begin{proof}
+On the unit sphere of the centered space $U\subset\R^5$, set
+$z=1-4Q/5=2p_4-3/10$. We have $0\le z\le1$ by $p_4\ge1/5$ and $Q\ge0$.
+Except at the zeros of $Q$,
+\[
+ \frac1Q=\frac45\sum_{n=0}^{N-1}z^n+\frac{z^N}Q,\qquad N=40,\qquad
+ d=\frac{\sqrt5}{8}\E(1/Q).
+\]
+
+\paragraph{Polynomial part.}
+For a standard normal $X$ expand
+\[
+ A_k(T)=\E(X+T)^{4k}
+  =\sum_{j=0}^{2k}\binom{4k}{2j}(4k-2j-1)!!\,T^{2j},
+\]
+where $(-1)!!=1$. Let $L$ kill odd powers of $T$ and send
+$T^{2j}$ to $(2j-1)!!(-1/5)^j$. For independent standard normals
+$X_1,\ldots,X_5$, the exponential generating function of $(X_i+T)_i$
+after expectation and application of $L$ is
+$\exp(\sum t_i^2/2-(\sum t_i)^2/10)$. This is the generating function
+of the orthogonal projection onto $U$. Separating its radius gives
+\[
+ \E p_4^k=
+ \frac{1}{4^k(2k+1)!}\,
+ L\left(\sum_{k_1+\cdots+k_5=k}
+ \binom{k}{k_1,\ldots,k_5}\prod_{i=1}^5 A_{k_i}(T)\right).
+\]
+Indeed the denominator is the $4k$-th radial moment in dimension four.
+Binomial expansion now gives the moments of $z$.
+
+\paragraph{Off the caps.}
+Take caps of angular radius $\arcsin(9/20)$ about the ten zeros on the
+sphere. They are disjoint since the largest inner product between distinct
+centers is $1/4$. Off them, $M=\max_i u_i^2\le(4/5)(1-(9/20)^2)=319/500$.
+For $M\le1/2$ use $p_4\le M$, and otherwise use
+$p_4\le M^2+(1-M)^2$. In either case $Q\ge1/4$, so the contribution to
+the mean of the remainder lies between zero and $4(4/5)^N$.
+
+\paragraph{In the caps.}
+In one cap write $u=\sqrt{1-r^2}(4,-1,-1,-1,-1)/\sqrt{20}+rv$,
+where $v$ is uniform on the unit sphere in $U\cap\{v_1=0\}$.
+Expansion gives
+\[
+ Q=\tfrac52r^2w,\quad
+ w=1-\bigl(\tfrac7{20}+p_4(v)\bigr)r^2+
+ \tfrac2{\sqrt5}p_3(v)r\sqrt{1-r^2}.
+\]
+Each $v_i^2\le3/4$ by projection, hence $p_4(v)\le3/4$. Subtracting
+$1/4$ from each of the last four squares before pairing with $v$ gives
+$p_3(v)^2\le p_4(v)-1/4$. Thus the even part of $w$ lies between
+$1-11r^2/10$ and $1$, and its odd part has magnitude at most $13r/20$.
+
+Set $\phi(r,w)=(1-2r^2w)^N/w$. The area element
+$r^2\,\dd r\,\dd\sigma(v)/\sqrt{1-r^2}$ cancels the quadratic zero.
+The ten caps together contribute
+\[
+ \frac8\pi\int_0^{9/20}\frac{\E_v\phi(r,w)}{\sqrt{1-r^2}}\,\dd r.
+\]
+On $[a,b]$ put $c=1-11b^2/10$ and $h=13b/20$. The integrand without
+$8/\pi$ lies between
+\[
+ \phi(b,1)\quad\text{and}\quad
+ (1+b^2)\frac{\phi(a,c-h)+\phi(a,c+h)}2 .
+\]
+Indeed $\phi$ decreases in both arguments and is convex in $w$ on the
+range in use, where $w>0$ and $2r^2w<1$. Pair $v$ with $-v$. Convexity
+makes the pair average increase with the separation about its center.
+Finally $1/\sqrt{1-r^2}\le1+b^2$ here. We sum the two bounds on the
+900 intervals $[j/2000,(j+1)/2000]$ for $0\le j<900$.
+
+\paragraph{Gamma value.}
+By the Chowla--Selberg formula of Section~\ref{sec:cm}, with
+$q_a=\exp(-2\pi\sqrt{30}/a)$,
+\[
+ D^4=\frac{(4\pi)^4\,120^2\cdot30}{640^2}
+ \prod_{a\in\{1,2,3,5\}}\left[
+ e^{-\pi\sqrt{30}/(3a)}
+ \prod_{n\ge1}(1-q_a^n)^4\right].
+\]
+For $0<q<1/500$ the product $\prod_{n\ge1}(1-q^n)$ lies between
+$1-q/(1-q)$ and $1-q$. To enclose $e^{-x}$ for $0<x<40$, invert the
+Taylor sum for $e^x$ through degree 120, bounding its remainder by the
+last term times $x/(121-x)$. This follows by a geometric majorant.
+
+\paragraph{Finite arithmetic.}
+We use $3.14159265<\pi<3.14159266$ (for example by the alternating
+series in Machin's formula), integer square roots and outward rounding
+to multiples of $10^{-10}$. The rational computation in
+\texttt{verification/bound.py} gives the first two intervals and,
+using the unrounded intermediate fractions, bounds the last ratio between
+$0.9511358078$ and $1.0674936627$, inclusively. The accompanying
+certificate records the intermediate enclosures. The calculation uses
+only the two analytic expressions above.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:central-density}]
+Section~\ref{sec:sphere} gives continuity at zero.
+By Section~\ref{sec:odd}, $(d/D)^{24}=2^k$ for an integer $k$.
+Lemma~\ref{lem:intervals} puts this power strictly between $1/2$ and $2$.
+Thus $k=0$, and positivity gives $d=D$.
+\end{proof}
