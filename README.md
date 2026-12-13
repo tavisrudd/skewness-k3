@@ -14,19 +14,46 @@ The sampling law of skewness has been studied since Fisher's work in 1930. For s
 
 Six plates follow the proof from a centered sample to the one power of two that fits the final interval. The captions distinguish exact sections from schematic views. The [PDF](visual_proof/skewness_visual_proof.pdf) contains the same pages. The [manuscript](main.pdf) gives the proofs and the hypotheses behind the comparisons.
 
-![Cover showing how a narrow window around zero measures the height of the density](visual_proof/pages/page-1.png)
+[![Cover showing how a narrow window around zero measures the height of the density](visual_proof/pages/page-1.png)](visual_proof/skewness_visual_proof.pdf)
 
-![Plate 1. Centering and normalizing six observations, then following a level through a critical point](visual_proof/pages/page-2.png)
+<p>
+<a id="proof-thumbnails" name="proof-thumbnails"></a><a name="user-content-proof-thumbnails"></a>
+<a href="#user-content-proof-plate-1"><img src="visual_proof/pages/page-2.png" width="128" alt="Go to proof plate 1"></a>
+<a href="#user-content-proof-plate-2"><img src="visual_proof/pages/page-3.png" width="128" alt="Go to proof plate 2"></a>
+<a href="#user-content-proof-plate-3"><img src="visual_proof/pages/page-4.png" width="128" alt="Go to proof plate 3"></a>
+<a href="#user-content-proof-plate-4"><img src="visual_proof/pages/page-5.png" width="128" alt="Go to proof plate 4"></a>
+<a href="#user-content-proof-plate-5"><img src="visual_proof/pages/page-6.png" width="128" alt="Go to proof plate 5"></a>
+<a href="#user-content-proof-plate-6"><img src="visual_proof/pages/page-7.png" width="128" alt="Go to proof plate 6"></a>
+</p>
 
-![Plate 2. A signed pentagon parametrizes the Segre cubic and an exact plane section shows a zero line of the quartic](visual_proof/pages/page-3.png)
+<details>
+<summary><strong>Show or hide all 6 plates</strong></summary>
 
-![Plate 3. A blowup separates directions and a tube turns the real integral into a K3 period](visual_proof/pages/page-4.png)
+<a id="proof-plate-1" name="proof-plate-1"></a><a name="user-content-proof-plate-1"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-![Plate 4. Five unit intersections give square three halves, leaving just two opposite lattice points](visual_proof/pages/page-5.png)
+[![Plate 1. Centering and normalizing six observations, then following a level through a critical point](visual_proof/pages/page-2.png)](visual_proof/skewness_visual_proof.pdf)
 
-![Plate 5. Two pairs of elliptic curves and a comparison of differentials determine all odd valuations](visual_proof/pages/page-6.png)
+<a id="proof-plate-2" name="proof-plate-2"></a><a name="user-content-proof-plate-2"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-![Plate 6. Independent rational bounds put the ratio to the twenty-fourth power strictly between one half and two](visual_proof/pages/page-7.png)
+[![Plate 2. A signed pentagon parametrizes the Segre cubic and an exact plane section shows a zero line of the quartic](visual_proof/pages/page-3.png)](visual_proof/skewness_visual_proof.pdf)
+
+<a id="proof-plate-3" name="proof-plate-3"></a><a name="user-content-proof-plate-3"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
+[![Plate 3. A blowup separates directions and a tube turns the real integral into a K3 period](visual_proof/pages/page-4.png)](visual_proof/skewness_visual_proof.pdf)
+
+<a id="proof-plate-4" name="proof-plate-4"></a><a name="user-content-proof-plate-4"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
+[![Plate 4. Five unit intersections give square three halves, leaving just two opposite lattice points](visual_proof/pages/page-5.png)](visual_proof/skewness_visual_proof.pdf)
+
+<a id="proof-plate-5" name="proof-plate-5"></a><a name="user-content-proof-plate-5"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
+[![Plate 5. Two pairs of elliptic curves and a comparison of differentials determine all odd valuations](visual_proof/pages/page-6.png)](visual_proof/skewness_visual_proof.pdf)
+
+<a id="proof-plate-6" name="proof-plate-6"></a><a name="user-content-proof-plate-6"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
+[![Plate 6. Independent rational bounds put the ratio to the twenty-fourth power strictly between one half and two](visual_proof/pages/page-7.png)](visual_proof/skewness_visual_proof.pdf)
+
+</details>
 
 ## The idea in brief
 
