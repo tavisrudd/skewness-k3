@@ -67,6 +67,12 @@ The probability of $|G|<h$ is $2hd+o(h)$ as the tolerance $h$ tends to zero. The
 
 The zero-skewness condition cuts out a cubic. Parametrizing it gives an integral whose denominator vanishes in five projective directions. Each contributes one intersection to the calculation of the period. Once the cycle is known, the remaining question is how to normalize the differential.
 
+## Where four of the ten nodes occur in synchronization
+
+At a critical centered sample of zero skewness, three observations have one sign and three have the opposite sign, all with equal magnitude. Identifying opposite samples gives ten nodes. Require the last two observations to agree and choose their sign positive. The remaining positive observation can occupy any of four positions.
+
+In [The Energy Barrier to Synchrony in a Split Square of Kuramoto Oscillators](https://github.com/tavisrudd/kuramoto-split-square-barrier), the part of this section where the common coordinate is nonzero gives the critical energy surface for the three rescaled rotations. Its four nodes are the four limiting saddles. The density calculation here also needs the smooth part of the cubic.
+
 ## Verification
 
 From the repository root, `make verify` checks the hashes and reproduces the rational certificate with Python. The [verification guide](verification/README.md) explains the analytic inputs. With Nix flakes enabled, `make check` also rebuilds both PDFs and the seven embedded pages in a temporary directory and compares the bytes with the tracked files. The [companion source](visual_proof/skewness_visual_proof.tex) contains the vector drawings.
