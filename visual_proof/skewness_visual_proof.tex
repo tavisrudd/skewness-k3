@@ -5,8 +5,8 @@
 \usepackage{amsmath,stix2,plex-mono,microtype,tikz}
 \usetikzlibrary{arrows.meta,calc}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={How Often Is Skewness Almost Zero?},
- pdfauthor={Tavis Rudd},pdfsubject={A visual guide to the proof of A K3 Period for the Density of Sample Skewness at Zero}}
+\hypersetup{pdftitle={The density of sample skewness at zero for six observations},
+ pdflang={en},pdfauthor={Tavis Rudd},pdfsubject={A visual guide to the proof of A K3 Period for the Density of Sample Skewness at Zero}}
 \definecolor{ink}{HTML}{282820}
 \definecolor{blue}{HTML}{254C87}
 \definecolor{red}{HTML}{AD3D28}
@@ -49,7 +49,7 @@
 \mono{VISUAL PROOF / SAMPLE SKEWNESS}\par
 \vfill
 \begin{minipage}{.466\linewidth}
-{\sizeat{36}{40}How often is skewness\\almost zero?\par}
+{\sizeat{36}{40}The density of sample\\skewness at zero for\\six observations\par}
 \vspace{15pt}
 {\sizeat{15}{19}A visual guide to the proof\par}
 \vspace{32pt}
@@ -79,7 +79,7 @@ zero is the exact quantity we seek.}
 \hr\vspace{10pt}
 \repo\hfill\mono{A visual guide in six plates}
 
-\plate{1}{THE SAMPLE}{Why can we measure a density at a critical value?}
+\plate{1}{THE SAMPLE}{For six normal observations, the skewness density is continuous at zero}
 {Subtracting the mean and dividing by length leaves a random direction. At twenty of those directions the skewness is stationary at zero.}
 \begin{panel}
 \sub{Six observations, one direction}{local argument}
@@ -137,7 +137,7 @@ as the level crosses zero.
 \end{panel}
 \takeaway{The probability of $|G|<h$ is $2hd+o(h)$. We can compute $d$ on the zero level itself.}
 
-\plate{2}{THE QUARTIC}{How does a cubic give a reciprocal quartic?}
+\plate{2}{THE QUARTIC}{The density at zero is a scaled average of the reciprocal of a quartic}
 {The zero level, up to scale, is the Segre cubic. Six signed pentagons parametrize it by quadrics on a four-dimensional space.}
 \begin{panel}
 \sub{One quadratic from a pentagon}{exact example}
@@ -189,7 +189,7 @@ $\int_0^\infty e^{-r^4 Q}r^3\,dr=1/(4Q)$.
 \end{panel}
 \takeaway{For a uniform direction on $S^3$ in the centered five-coordinate space, $d=(\sqrt5/8)\,\mathbb E(1/Q)$.}
 
-\plate{3}{THE RESIDUE}{Where is the K3 surface in the integral?}
+\plate{3}{THE RESIDUE}{The density at zero is proportional to an absolute K3 period}
 {The denominator vanishes in five real projective directions. Replacing each point by its directions of approach separates the surface from the real domain.}
 \begin{panel}
 \sub{Cancel the double zero}{local argument}
@@ -240,7 +240,7 @@ metric on the centered space, taking absolute values gives the formula below.
 \end{panel}
 \takeaway{The density is an absolute period, $d=\dfrac{\sqrt5}{4\pi}\left|\int_\beta\omega\right|$. Which cycle is $\beta$?}
 
-\plate{4}{THE CYCLE}{Five intersections determine the period}
+\plate{4}{THE CYCLE}{Five intersections determine the period vector up to sign}
 {Move through the pencil $p_2^2-tp_4=0$ from the double quadric at $t=0$ to the five nodes at $t=20/13$. The real domain misses every intermediate surface.}
 \begin{panel}
 \sub{One imaginary ball per node}{from the paper}
@@ -288,7 +288,7 @@ and $|m|\le3$. If $m=0$ then $n^2=30$, which is impossible.}
 \end{panel}
 \takeaway{Up to sign, the period vector is half the short lattice vector. The remaining scale belongs to the differential.}
 
-\plate{5}{THE SCALE}{Why is only a power of two left?}
+\plate{5}{THE SCALE}{Odd primes cancel from the rational scale factor}
 {Two products of elliptic curves have the same Kummer surface. The Shioda--Inose construction relates it to our K3 surface.}
 \begin{panel}
 \sub{Four periods in two pairs}{from the paper}
@@ -341,7 +341,7 @@ The factor $5^{12}$ in $640^{12}$ cancels the full odd denominator.
 \end{panel}
 \takeaway{The positive rational number $R$ has no odd prime factor in its numerator or denominator. Hence $R=2^k$, $k\in\mathbb Z$.}
 
-\plate{6}{THE BOUNDS}{How can a short interval prove an exact formula?}
+\plate{6}{THE BOUNDS}{The bounds force the scale factor to equal one}
 {Estimate the spherical integral and the proposed Gamma value independently. Only one power of two fits between the resulting bounds.}
 \begin{panel}
 \sub{Bound the two sides}{from the paper}
