@@ -1,4 +1,4 @@
-\section{The differential at odd primes}\label{sec:odd}
+\section{The differential at odd primes}\label{sec:odd}\ReaderFocus{prop:odd-valuations}
 
 The two maps to the Kummer surface have degree two. At an odd prime
 we can therefore compare integral differentials in a common function
@@ -6,14 +6,14 @@ field. The choice of model matters at five. In the six Segre coordinates
 the residue acquires a factor of $\sqrt{5}$, and the resulting form
 stays integral even above the singular points of the special fibres.
 
-\begin{proposition}\label{prop:odd-valuations}
+\begin{proposition}[Odd-prime valuations]\label{prop:odd-valuations}
 At every place above an odd prime $p$, with $v_p(p)=1$, we have
 \[
  v_p(c_{13})=v_p(c_{25})=-\tfrac12 v_p(5).
 \]
-\end{proposition}
+\end{proposition}\uses{sub:comparison}\ReaderPlate{5}\ReaderInteractive{primes}
 
-\subsection*{The residue in six coordinates}
+\subsection*{The residue in six coordinates}\label{sub:coordinates}\uses{eq:segre-jacobian, prop:absolute-residue, prop:spherical-density}\ReaderCites{odd-Dolgachev, Hashimoto}
 
 Write $e_j$ for the elementary symmetric functions of $y_1,\ldots,y_6$.
 We use the projective model
@@ -55,7 +55,7 @@ $\sum_i y_i^2=-2e_2$. Taking the remaining residue gives
 $\pm(\sqrt6/6)\omega'$ on the cubic side and
 $\pm(\sqrt{30}/6)\omega$ on the quartic side.
 
-\subsection*{The fibres at three and five}
+\subsection*{The fibres at three and five}\label{sub:fibres}
 
 On $e_1=e_2=0$ the Jacobian rows are $(1)$, $(-y_i)$ and $(y_i^2)$.
 Rank drops precisely when there are at most two coordinate values.
@@ -123,7 +123,7 @@ splitting the resulting polynomial give \eqref{eq:odd-local}.
 The residue formula follows by adjunction, since all coordinate
 Jacobians are units.
 
-\subsection*{Comparison in the common field}
+\subsection*{Comparison in the common field}\label{sub:comparison}\uses{sub:products, eq:odd-residue, eq:odd-local}
 
 \begin{proof}[Proof of Proposition~\ref{prop:odd-valuations}]
 Fix $ab=13$ or $25$ and write $A=E_a\times E_b$. Work over a
@@ -208,5 +208,5 @@ valuation $-12$ at five and zero at every other odd prime. Hence
    =640^{12}\alpha^{24}
    =5^{12}\bigl|(c_{13}c_{25})^{12}\bigr|
    =2^k,\qquad k\in\Z .
-\end{equation}
+\end{equation}\uses{eq:cm-rational-power, prop:odd-valuations}\ReaderInteractive{bounds}
 The argument allows negative exponents.

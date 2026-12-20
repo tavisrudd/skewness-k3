@@ -1,0 +1,874 @@
+% sec:intro
+\ReaderSymbol{sec:intro}{X_i}
+  {Observation}{Real random variable}
+  {The observation indexed by $i=1,\ldots,6$. The six observations are independent and share one nondegenerate normal law.}
+  {}
+  {sec:intro}
+\ReaderAlias{sec:intro}{X_i}{X_1,X_6}
+\ReaderSymbol{sec:intro}{\bar X}
+  {Sample mean}{Real random variable}
+  {$\bar X=(X_1+\cdots+X_6)/6$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{m_j}
+  {Central sample moment}{Real statistic}
+  {$m_j=\frac16\sum_{i=1}^6(X_i-\bar X)^j$, in particular for $j=2,3$.}
+  {}
+  {sec:intro}
+\ReaderAlias{sec:intro}{m_j}{m_2,m_3}
+\ReaderSymbol{sec:intro}{G}
+  {Signed sample skewness}{Dimensionless statistic}
+  {$G=m_3/m_2^{3/2}$ on samples with $m_2>0$. On the sphere of centered directions this is $\sqrt6 f$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{h}
+  {Tolerance}{Small positive number}
+  {A positive tolerance defining the event $\lvert G\rvert<h$.}
+  {}
+  {sec:intro}
+\ReaderSymbol{sec:intro}{d}
+  {Density at zero}{Positive real number}
+  {$d=f_G(0)$ gives the leading probability $2hd$ of landing within $h$ of zero.}
+  {}
+  {thm:central-density}
+\ReaderSymbol{sec:intro}{f_G}
+  {Skewness density}{Probability density near zero}
+  {The density of the signed statistic $G$, taken in its continuous version near zero.}
+  {}
+  {cor:corner}
+\ReaderSymbol{sec:intro}{\chi}
+  {Kronecker character}{Quadratic character of discriminant $-120$}
+  {$\chi(a)=\bigl(\frac{-120}{a}\bigr)$ sets the exponent of each Gamma factor.}
+  {}
+  {thm:central-density}
+\ReaderSymbol{sec:intro}{\Gamma}
+  {Gamma function}{Special function}
+  {For $x>0$, $\Gamma(x)=\int_0^\infty t^{x-1}e^{-t}\,\mathrm dt$.}
+  {}
+  {thm:central-density}
+\ReaderSymbol{sec:intro}{P}
+  {Gamma product}{Positive real number}
+  {$P=\prod_{a=1}^{119}\Gamma(a/120)^{\chi(a)}$.}
+  {}
+  {thm:central-density}
+\ReaderSymbol{sec:intro}{D}
+  {Proposed central height}{Positive real number}
+  {$D=P^{1/4}/\sqrt{640}$ uses the positive fourth root.}
+  {}
+  {thm:central-density}
+\ReaderSymbol{sec:intro}{S}
+  {Resolved quartic}{Smooth complex K3 surface}
+  {The strict transform of the complex quartic $Q=0$ in the blowup at the five frame points.}
+  {}
+  {prop:absolute-residue}
+\ReaderSymbol{sec:intro}{R}
+  {Scale comparison}{Positive rational number}
+  {$R=(d/D)^{24}$ measures the remaining discrepancy after comparing periods.}
+  {}
+  {eq:odd-power-of-two}
+
+% sec:sphere
+\ReaderUse{sec:sphere}{sec:intro}{G}
+\ReaderUse{sec:sphere}{sec:intro}{d}
+\ReaderUse{sec:sphere}{sec:intro}{f_G}
+\ReaderSymbol{sec:sphere}{H}
+  {Centered sample space}{Five-dimensional hyperplane}
+  {$H$ consists of six coordinates $y_i$ with sum zero.}
+  {}
+  {sec:sphere}
+\ReaderSymbol{sec:sphere}{y_i}
+  {Centered coordinates}{Six components with sum zero}
+  {The coordinate indexed by $i=1,\ldots,6$ of $y\in H$.}
+  {}
+  {sec:sphere}
+\ReaderSymbol{sec:sphere}{S(H)}
+  {Sphere of centered directions}{Unit four-sphere}
+  {The unit sphere in $H$ for the Euclidean metric inherited from $\mathbb R^6$.}
+  {}
+  {sec:sphere}
+\ReaderSymbol{sec:sphere}{f}
+  {Cubic statistic}{Homogeneous polynomial on $H$}
+  {$f(y)=\sum_i y_i^3$.}
+  {}
+  {sec:sphere}
+\ReaderSymbol{sec:sphere}{Z}
+  {Zero-skewness cone}{Cubic hypersurface in $H$}
+  {$Z=\{y\in H:f(y)=0\}$ is the affine cone over the Segre cubic. $Z_{\mathrm{reg}}$ is its smooth locus.}
+  {}
+  {sec:sphere}
+\ReaderAlias{sec:sphere}{Z}{Z_{\mathrm{reg}}}
+\ReaderSymbol{sec:sphere}{L}
+  {Spherical zero level}{Three-dimensional level set}
+  {$L=Z\cap S(H)$. Its regular locus $L_{\mathrm{reg}}$ omits the twenty balanced sign vectors divided by $\sqrt6$.}
+  {}
+  {sec:sphere}
+\ReaderAlias{sec:sphere}{L}{L_{\mathrm{reg}}}
+\ReaderSymbol{sec:sphere}{U}
+  {Quartic parameter space}{Four-dimensional vector space}
+  {$U=\{u\in\mathbb R^5:\sum_{i=1}^5u_i=0\}$, with complexification $U_{\mathbb C}$.}
+  {}
+  {prop:spherical-density}
+\ReaderAlias{sec:sphere}{U}{U_{\C}}
+\ReaderSymbol{sec:sphere}{u}
+  {Quartic coordinates}{Vector in $U$}
+  {A vector $u$ of the quartic parameter space $U$ or its complexification, with coordinates indexed by $1,\ldots,5$.}
+  {}
+  {prop:spherical-density}
+\ReaderAlias{sec:sphere}{u}{u_i,u_a,u_b,u_c,u_d}
+\ReaderSymbol{sec:sphere}{p_j}
+  {Power sum}{Homogeneous polynomial}
+  {$p_j(u)=\sum_{i=1}^5u_i^j$. In particular $p_1=0$ on $U$ and $p_2=1$ on $S(U)$.}
+  {}
+  {prop:spherical-density}
+\ReaderAlias{sec:sphere}{p_j}{p_1,p_2,p_3,p_4}
+\ReaderSymbol{sec:sphere}{Q}
+  {Quartic denominator}{Degree-four polynomial}
+  {$Q=\tfrac52(\tfrac{13}{20}p_2^2-p_4)=3\lVert q(u)\rVert^2$ on real vectors.}
+  {}
+  {eq:quartic-sum-of-squares}
+\ReaderSymbol{sec:sphere}{S(U)}
+  {Sphere of quartic directions}{Unit three-sphere}
+  {$S(U)=\{u\in U:p_2=1\}$ in the real parameter space.}
+  {}
+  {eq:spherical-density}
+\ReaderSymbol{sec:sphere}{\dd\sigma}
+  {Spherical area element}{Euclidean surface measure}
+  {The measure induced by the Euclidean metric on the indicated unit sphere.}
+  {}
+  {eq:spherical-density}
+\ReaderSymbol{sec:sphere}{\nabla_H}
+  {Gradient in the hyperplane}{Tangent vector in $H$}
+  {Project the ambient gradient $(3y_i^2)_i$ onto $H$.}
+  {}
+  {eq:skewness-coarea}
+\ReaderSymbol{par:sphere-morse}{s}
+  {Density Morse coordinates}{Two real two-vectors}
+  {The two coordinate vectors of a Morse chart near a critical point, with $f=|s|^2-|t|^2$.}
+  {}
+  {par:sphere-morse}
+\ReaderAlias{par:sphere-morse}{s}{t}
+\ReaderSymbol{proof-cor:corner}{s}
+  {Skewness Morse coordinates}{Two real two-vectors}
+  {The two coordinate vectors of a Morse chart near a critical point, with $G=3(|s|^2-|t|^2)$.}
+  {}
+  {cor:corner}
+\ReaderAlias{proof-cor:corner}{s}{t}
+\ReaderSymbol{sec:sphere}{w(a}
+  {Local angular weight}{Continuous compactly supported function}
+  {Integrate the cutoff volume over the two angular variables, keeping $a=\lVert s\rVert^2$ and $b=\lVert t\rVert^2$.}
+  {}
+  {prop:spherical-density}
+\ReaderAlias{sec:sphere}{w(a}{b)}
+\ReaderSymbol{sec:sphere}{A}
+  {Incidence matrix}{Ten rows and five columns}
+  {Each edge of the complete graph on five vertices gives a row with ones at its endpoints.}
+  {}
+  {eq:quartic-sum-of-squares}
+\ReaderSymbol{sec:sphere}{J}
+  {All-ones matrix}{Square matrix}
+  {A matrix with every entry equal to one. It has size five in $A^tA=3I+J$ and size ten in the edge-space expansion of $TT^t$.}
+  {}
+  {eq:quartic-sum-of-squares}
+\ReaderSymbol{sec:sphere}{\Pi}
+  {Edge projection}{Orthogonal projector}
+  {Project the ten edge weights onto $\ker A^t$.}
+  {}
+  {eq:quartic-sum-of-squares}
+\ReaderSymbol{sec:sphere}{b(u)}
+  {Edge products}{Ten quadratic coordinates}
+  {The entry for edge $ab$ is $u_a u_b$.}
+  {}
+  {eq:quartic-sum-of-squares}
+\ReaderAlias{sec:sphere}{b(u)}{b(a_i)}
+\ReaderSymbol{sec:sphere}{q}
+  {Projected quadrics}{Quadratic map to $\ker A^t$}
+  {$q(u)=\Pi b(u)$ removes the vertex contributions.}
+  {}
+  {eq:quartic-sum-of-squares}
+\ReaderSymbol{sec:sphere}{a_i}
+  {Frame direction}{Centered coordinate vector}
+  {$a_i=e_i-\mathbf1/5$ subtracts the mean from a standard basis vector.}
+  {}
+  {prop:spherical-density}
+\ReaderAlias{sec:sphere}{a_i}{a_j}
+\ReaderSymbol{sec:sphere}{A_5}
+  {Even permutations}{Group of order sixty}
+  {The alternating group permutes the five coordinates and acts on six pentagons.}
+  {}
+  {sec:sphere}
+\ReaderSymbol{sec:sphere}{T}
+  {Pentagon signs}{Ten by six matrix}
+  {The six columns are the $A_5$-orbit of one pentagon sign vector, with $+1$ on pentagon edges and $-1$ on the other edges.}
+  {}
+  {prop:spherical-density}
+\ReaderSymbol{sec:sphere}{Y}
+  {Quadratic parametrization}{Map from $U$ to $H$}
+  {$Y(u)=T^t q(u)/\sqrt{12}$ satisfies $\sum_i Y_i^3=0$.}
+  {}
+  {prop:spherical-density}
+\ReaderAlias{sec:sphere}{Y}{Y_i}
+\ReaderSymbol{sec:sphere}{DY}
+  {Differential of the parametrization}{Linear map at $u$}
+  {$DY(u)r$ is the first variation of $Y$ in direction $r$.}
+  {}
+  {eq:segre-jacobian}
+\ReaderSymbol{sec:sphere}{J_4}
+  {Four-dimensional Jacobian}{Nonnegative volume factor}
+  {$J_4Y$ measures the four-dimensional volume expansion of $DY$.}
+  {}
+  {eq:segre-jacobian}
+\ReaderSymbol{sec:sphere}{W}
+  {Angular probability weight}{Smooth function of two squared radii}
+  {The weight obtained by angular integration of the cutoff spherical probability element at fixed $u=3|s|^2$ and $v=3|t|^2$, with $W(0,0)=\pi^2/(9\,\mathrm{vol}(S^4))$.}
+  {}
+  {cor:corner}
+
+% sec:residue
+\ReaderUse{sec:residue}{sec:intro}{d}
+\ReaderUse{sec:residue}{sec:intro}{S}
+\ReaderSymbol{sec:residue}{S^5}
+  {Boundary of a small ball}{Real five-sphere}
+  {Around a point in a complex threefold, a small ball has six real dimensions. Its boundary is a five-sphere.}
+  {}
+  {sec:residue}
+\ReaderUse{sec:residue}{sec:sphere}{U}
+\ReaderUse{sec:residue}{sec:sphere}{u}
+\ReaderUse{sec:residue}{sec:sphere}{p_j}
+\ReaderUse{sec:residue}{sec:sphere}{Q}
+\ReaderUse{sec:residue}{sec:sphere}{S(U)}
+\ReaderUse{sec:residue}{sec:sphere}{\dd\sigma}
+\ReaderUse{sec:residue}{sec:sphere}{a_i}
+\ReaderSymbol{sec:residue}{\Omega}
+  {Projective volume numerator}{Differential three-form}
+  {The contraction of the Euclidean volume form on $U_{\mathbb C}$ with the Euler field. The volume is oriented by $(e_1-e_5,\ldots,e_4-e_5)$ and has coefficient $\sqrt5$ in that frame.}
+  {}
+  {sec:residue}
+\ReaderSymbol{sec:residue}{\eta}
+  {Rational volume form}{Meromorphic three-form}
+  {The rational three-form descending from $\Omega/Q$ to projective space, also denoting its pullback to $B$, where its divisor is $-S$.}
+  {}
+  {prop:absolute-residue}
+\ReaderSymbol{sec:residue}{B}
+  {Ambient blowup}{Smooth projective threefold}
+  {Blow up the five frame points in the projective space of $U_{\mathbb C}$.}
+  {}
+  {prop:absolute-residue}
+\ReaderSymbol{sec:residue}{\omega}
+  {Residue on the K3 surface}{Holomorphic two-form}
+  {The residue of $\eta$ along $S$ is a nowhere vanishing two-form.}
+  {}
+  {prop:absolute-residue}
+\ReaderSymbol{sec:residue}{t_4}
+  {Five-node quartic}{Member of the quartic pencil}
+  {The parameter $(20:-13)$ gives $20p_4-13p_2^2=0$.}
+  {}
+  {prop:absolute-residue}
+\ReaderSymbol{sec:residue}{T(S)}
+  {Transcendental lattice}{Rank-two integral lattice}
+  {The orthogonal complement of $\NS(S)$ in integral degree-two cohomology for the intersection pairing. Here it has rank two and diagonal Gram entries $6,20$.}
+  {}
+  {prop:absolute-residue}
+\ReaderSymbol{sec:residue}{\NS(S)}
+  {Néron–Severi lattice}{Lattice of divisor classes}
+  {The classes of algebraic divisors on $S$ carry the intersection pairing.}
+  {}
+  {prop:absolute-residue}
+\ReaderSymbol{sec:residue}{M}
+  {Real integration cycle}{Oriented real three-manifold}
+  {$M=B(\mathbb R)$ carries the orientation defined by $\eta$.}
+  {}
+  {eq:real-complement-period}
+\ReaderSymbol{sec:residue}{\beta}
+  {Tube class}{Integral two-cycle up to ambient classes}
+  {A class in $H_2(S,\mathbb Z)$ whose tube of counterclockwise normal circles represents $[M]$. It is defined modulo intersections of ambient four-cycles with $S$.}
+  {}
+  {eq:absolute-real-period}
+
+% sec:cycle
+\ReaderUse{sec:cycle}{sec:intro}{d}
+\ReaderUse{sec:cycle}{sec:intro}{S}
+\ReaderUse{sec:cycle}{sec:sphere}{y_i}
+\ReaderUse{sec:cycle}{sec:sphere}{U}
+\ReaderUse{sec:cycle}{sec:sphere}{u}
+\ReaderUse{sec:cycle}{sec:sphere}{p_j}
+\ReaderUse{sec:cycle}{sec:sphere}{A_5}
+\ReaderUse{sec:cycle}{sec:sphere}{Y}
+\ReaderUse{sec:cycle}{sec:residue}{\Omega}
+\ReaderUse{sec:cycle}{sec:residue}{B}
+\ReaderUse{sec:cycle}{sec:residue}{\omega}
+\ReaderUse{sec:cycle}{sec:residue}{t_4}
+\ReaderUse{sec:cycle}{sec:residue}{T(S)}
+\ReaderUse{sec:cycle}{sec:residue}{\NS(S)}
+\ReaderUse{sec:cycle}{sec:residue}{M}
+\ReaderUse{sec:cycle}{sec:residue}{\beta}
+\ReaderSymbol{sec:cycle}{\operatorname{pr}_T}
+  {Transcendental projection}{Rational orthogonal projection}
+  {Project degree-two classes onto $T(S)$ using the intersection pairing.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{e_6}
+  {Short lattice axis}{Integral class of square six}
+  {The basis class of square six in the orthogonal basis of $T(S)$.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{e_{20}}
+  {Long lattice axis}{Integral class of square twenty}
+  {The basis class of square twenty in the orthogonal basis of $T(S)$.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{X_t}
+  {Smooth quartic fibre}{Projective K3 surface}
+  {The projective quartic $p_2^2-tp_4=0$ in $\mathbb P(U_{\mathbb C})$. It is smooth and has empty real locus for $0<t<20/13$.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{t}
+  {Pencil parameter}{Real deformation parameter}
+  {The real pencil parameter $t$ ranges over $0<t<t_*$ during the smooth deformation, with nodal endpoint $t_*=20/13$ and double quadric at zero.}
+  {}
+  {prop:real-cycle}
+\ReaderAlias{sec:cycle}{t}{t_*}
+\ReaderSymbol{sec:cycle}{M_0}
+  {Original real locus}{Real projective three-space}
+  {The real projective space of $U$, oriented by $\Omega/(p_2^2-tp_4)$.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{b_t}
+  {Moving intersection class}{Integral two-cycle on $X_t$}
+  {The integral class on $X_t$ obtained by intersecting a four-chain bounding $M_0$ with $X_t$. Changing the chain adds a multiple of the hyperplane class.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{b_t^\circ}
+  {Primitive component}{Rational cohomology class}
+  {Subtract $(b_t\cdot H)H/4$ from $b_t$ to remove its hyperplane component.}
+  {}
+  {eq:cycle-square}
+\ReaderSymbol{sec:cycle}{H}
+  {Hyperplane class}{Divisor class of square four}
+  {The square-four hyperplane class of $X_t$, or its counterpart on the resolution $S$ pulled back from the nodal quartic.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{H^2}
+  {Second cohomology}{Integral cohomology group}
+  {Poincaré duality identifies $H^2(S,\mathbb Z)$ with the group of two-dimensional homology classes.}
+  {}
+  {sec:cycle}
+\ReaderSymbol{sec:cycle}{s}
+  {Base change parameter}{Local parameter near zero}
+  {The base change parameter $t=s^2$ in the family $p_2=sw$, $w^2=p_4$.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{R_0}
+  {Central quadric}{Smooth complex quadric}
+  {The smooth quadric $p_2=0$ in $\mathbb P(U_{\mathbb C})$, the base of the central double cover branched along $p_4=0$.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{\pi^*}
+  {Pullback from the quadric}{Map on degree-two classes}
+  {Pull a class on $R_0$ back through the double cover of the central fibre.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{\gamma}
+  {Ruling class}{Pair of integers}
+  {The bounding chain meets the central quadric in a class $\gamma=(a,b)$ in its two rulings.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{\epsilon}
+  {Local smoothing parameter}{Positive real number}
+  {Near a node the local equation is $z_1^2+z_2^2+z_3^2=-\epsilon$.}
+  {}
+  {eq:cycle-square}
+\ReaderSymbol{sec:cycle}{\delta_i}
+  {Vanishing sphere}{Local two-cycle of square $-2$}
+  {The local vanishing sphere of square $-2$ at the $i$-th node, $1\le i\le5$, given in the smoothing chart by $z\in\ii\mathbb R^3$ and $|z|^2=\epsilon$.}
+  {}
+  {eq:cycle-square}
+\ReaderAlias{sec:cycle}{\delta_i}{\delta_1,\delta_5}
+\ReaderSymbol{sec:cycle}{E_i}
+  {Exceptional curve}{Rational curve on $S$}
+  {Each resolved node contributes one conic of self-intersection $-2$.}
+  {}
+  {prop:real-cycle}
+\ReaderAlias{sec:cycle}{E_i}{E_1,E_5}
+\ReaderSymbol{sec:cycle}{v}
+  {Projected real class}{Rational class of square $3/2$}
+  {Project $\beta$ away from the hyperplane and the five exceptional curves.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{m}
+  {First dual coordinate}{Integer intersection number}
+  {$m=\beta\cdot e_6$ gives the coefficient $m/6$ on the short axis.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{n}
+  {Second dual coordinate}{Integer intersection number}
+  {$n=\beta\cdot e_{20}$ gives the coefficient $n/20$ on the long axis.}
+  {}
+  {prop:real-cycle}
+
+% sec:cm
+\ReaderUse{sec:cm}{sec:intro}{d}
+\ReaderUse{sec:cm}{sec:intro}{P}
+\ReaderUse{sec:cm}{sec:intro}{S}
+\ReaderUse{sec:cm}{sec:sphere}{U}
+\ReaderUse{sec:cm}{sec:residue}{\omega}
+\ReaderUse{sec:cm}{sec:residue}{T(S)}
+\ReaderUse{sec:cm}{sec:residue}{\NS(S)}
+\ReaderSymbol{sec:cm}{e_j}
+  {Lattice axis}{Integral basis class}
+  {Use $j=6,20$ for the two orthogonal axes of $T(S)$, indexed by their squares.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cm}{\alpha}
+  {Differential scale}{Positive real number}
+  {$\alpha=d/P^{1/4}$ compares the central height with the Gamma product.}
+  {}
+  {eq:cm-scale}
+\ReaderSymbol{sec:cm}{K_0}
+  {Complex multiplication field}{Imaginary quadratic field}
+  {$K_0=\mathbb Q(\sqrt{-30})$ has discriminant $-120$.}
+  {}
+  {sec:cm}
+\ReaderSymbol{sec:cm}{\mathcal O}
+  {Ring of integers}{Quadratic order}
+  {$\mathcal O=\mathbb Z[\sqrt{-30}]$ is the full ring of integers in $K_0$.}
+  {}
+  {sec:cm}
+\ReaderSymbol{sec:cm}{\tau_a}
+  {Period ratio}{Point in the upper half-plane}
+  {$\tau_a=\mathrm i\sqrt{30}/a$ for $a=1,2,3,5$.}
+  {}
+  {sec:cm}
+\ReaderSymbol{sec:cm}{y_a}
+  {Imaginary part}{Positive real number}
+  {$y_a=\operatorname{Im}\tau_a=\sqrt{30}/a$.}
+  {}
+  {sec:cm}
+\ReaderAlias{sec:cm}{y_a}{y_b}
+\ReaderSymbol{sec:cm}{\Omega_a}
+  {Real elliptic period}{Positive real number}
+  {$\Omega_a=2\pi\eta_{\mathrm{Ded}}(\tau_a)^2$ fixes the scale of the elliptic lattice.}
+  {}
+  {sec:cm}
+\ReaderAlias{sec:cm}{\Omega_a}{\Omega_b}
+\ReaderSymbol{sec:cm}{\eta_{\mathrm{Ded}}}
+  {Dedekind eta}{Holomorphic modular form of weight one half}
+  {The Dedekind eta function, $\eta_{\mathrm{Ded}}(\tau)=e^{\pi\ii\tau/12}\prod_{n\ge1}(1-e^{2\pi\ii n\tau})$ for $\operatorname{Im}\tau>0$.}
+  {}
+  {sec:cm}
+\ReaderSymbol{sec:cm}{E_a}
+  {Elliptic curve with complex multiplication}{Complex elliptic curve}
+  {The elliptic curve with period lattice $\Omega_a(\mathbb Z+\tau_a\mathbb Z)$ for its differential $\nu_a$, with $a\in\{1,2,3,5\}$.}
+  {}
+  {sec:cm}
+\ReaderAlias{sec:cm}{E_a}{E_b,E_1,E_2,E_3,E_5}
+\ReaderSymbol{sec:cm}{\nu_a}
+  {Elliptic differential}{Invariant one-form}
+  {The invariant differential $\dd x/y$ on the Weierstrass model $y^2=4x^3-g_2x-g_3$ of $E_a$, with $g_2^3-27g_3^2=1$.}
+  {}
+  {sec:cm}
+\ReaderAlias{sec:cm}{\nu_a}{\nu_b}
+\ReaderSymbol{sec:cm}{g_2}
+  {Weierstrass invariants}{Algebraic coefficients}
+  {The coefficients of $y^2=4x^3-g_2x-g_3$ for $E_a$, normalized by $g_2^3-27g_3^2=1$.}
+  {}
+  {sec:cm}
+\ReaderAlias{sec:cm}{g_2}{g_3}
+\ReaderSymbol{sec:cm}{A_{13}}
+  {First elliptic product}{Abelian surface}
+  {$A_{13}=E_1\times E_3$ has the oriented transcendental lattice of $S$.}
+  {}
+  {sub:products}
+\ReaderSymbol{sec:cm}{A_{25}}
+  {Second elliptic product}{Abelian surface}
+  {$A_{25}=E_2\times E_5$ supplies the two other ideal classes.}
+  {}
+  {sub:products}
+\ReaderSymbol{sec:cm}{A}
+  {Chosen product}{Abelian surface}
+  {Use $A=E_a\times E_b$ for $(a,b)=(1,3)$ or $(2,5)$.}
+  {}
+  {sub:products}
+\ReaderAlias{sec:cm}{A}{A_{ab}}
+\ReaderSymbol{sec:cm}{K}
+  {Common Kummer surface}{Smooth K3 surface}
+  {Resolve the quotient of $A_{13}$ by simultaneous negation.}
+  {}
+  {sub:products}
+\ReaderSymbol{sec:cm}{f}
+  {Shioda–Inose map}{Degree-two rational map}
+  {The degree-two rational map $S\dashrightarrow K$ furnished by the Shioda--Inose construction.}
+  {}
+  {sub:products}
+\ReaderSymbol{sec:cm}{g_{ab}}
+  {Product quotient map}{Degree-two rational map}
+  {The degree-two rational map $A_{ab}\dashrightarrow K$ for $(a,b)=(1,3),(2,5)$. It comes from the quotient by simultaneous negation, using the product isomorphism for $(2,5)$.}
+  {}
+  {eq:cm-differentials}
+\ReaderAlias{sec:cm}{g_{ab}}{g_{13},g_{25},g}
+\ReaderSymbol{sec:cm}{I_a}
+  {Ideal representative}{Ideal of the quadratic order}
+  {The ideal $(a,\sqrt{-30})$ in $\mathcal O=\mathbb Z[\sqrt{-30}]$, for $a\in\{1,2,3,5\}$, representing the elliptic period lattice up to homothety.}
+  {}
+  {sub:products}
+\ReaderAlias{sec:cm}{I_a}{I_2,I_3,I_5}
+\ReaderSymbol{sec:cm}{\kappa}
+  {Kummer differential}{Holomorphic two-form}
+  {Normalize the form on $K$ so that $f^*\kappa=\omega$.}
+  {}
+  {eq:cm-differentials}
+\ReaderSymbol{sec:cm}{c_{13}}
+  {Differential comparison}{Nonzero algebraic scalar}
+  {The nonzero algebraic scalar defined by $g_{ab}^*\kappa=c_{ab}\nu_a\wedge\nu_b$ for $(a,b)=(1,3),(2,5)$.}
+  {}
+  {eq:cm-differentials}
+\ReaderAlias{sec:cm}{c_{13}}{c_{25},c_{ab},c_{\sigma(ab)}}
+\ReaderSymbol{sec:cm}{N}
+  {Residue norm}{Positive real number}
+  {$N=\int_S\omega\wedge\bar\omega$ measures the size of the normalized two-form.}
+  {}
+  {prop:cm-scale}
+\ReaderSymbol{sec:cm}{z_j}
+  {Lattice period}{Complex number}
+  {$z_j=\int_{e_j}\omega$ for the two orthogonal lattice axes.}
+  {}
+  {prop:cm-scale}
+\ReaderAlias{sec:cm}{z_j}{z_6,z_{20}}
+\ReaderSymbol{sec:cm}{F}
+  {Normalized eta value}{Positive real function}
+  {$F(\tau)=\operatorname{Im}(\tau)\lvert\eta_{\mathrm{Ded}}(\tau)\rvert^4$.}
+  {}
+  {prop:cm-scale}
+\ReaderSymbol{sec:cm}{\phi}
+  {Comparison of Hodge structures}{Rational Hodge isometry}
+  {The rational Hodge isometry $g^*(f^*)^{-1}:T(S)_{\mathbb Q}\to T(A)_{\mathbb Q}$ for the chosen product and degree-two map $g$. It and its inverse are integral over $\mathbb Z[1/2]$.}
+  {}
+  {sub:descent}
+\ReaderSymbol{sec:cm}{\sigma}
+  {Galois automorphism}{Automorphism of the algebraic numbers}
+  {The automorphism permutes the CM curves while preserving pairs related by a degree-three isogeny.}
+  {}
+  {sub:descent}
+\ReaderSymbol{sec:cm}{\xi}
+  {Normalization ambiguity}{Twelfth root of unity}
+  {The scalar in $\sigma(c_{ab})=\xi c_{\sigma(ab)}$ includes the change of normalized elliptic differentials.}
+  {}
+  {eq:cm-rational-power}
+
+% sec:odd
+\ReaderUse{sec:odd}{sec:intro}{d}
+\ReaderUse{sec:odd}{sec:intro}{D}
+\ReaderUse{sec:odd}{sec:intro}{S}
+\ReaderUse{sec:odd}{sec:intro}{R}
+\ReaderSymbol{sec:odd}{H}
+  {Centered hyperplane}{Five-dimensional linear space}
+  {The hyperplane $e_1=y_1+\cdots+y_6=0$ in six-dimensional space, with coordinates $y_1,\ldots,y_5$ after eliminating $y_6$. Its real points form the centered sample space of the spherical density formula.}
+  {}
+  {sub:coordinates}
+\ReaderSymbol{sec:odd}{y_i}
+  {Segre coordinates}{Homogeneous coordinates on $\mathbb P^5$}
+  {The six coordinates, indexed by $i=1,\ldots,6$, in which $S'$ is given by $e_1=e_2=e_3=0$. On the special fibres they take values in a field of odd characteristic $p$.}
+  {}
+  {sub:coordinates}
+\ReaderUse{sec:odd}{sec:sphere}{U}
+\ReaderUse{sec:odd}{sec:sphere}{Q}
+\ReaderSymbol{sec:odd}{Y}
+  {Quadratic parametrization}{Map from $U$ to $H$}
+  {The parametrization of the Segre cubic with six quadratic components satisfying $\sum_iY_i=\sum_iY_i^3=0$ and $\sum_iY_i^2=Q/3$. In characteristic zero it identifies dense open subsets of the quartic surface $Q=0$ and of $S'$.}
+  {}
+  {sub:coordinates}
+\ReaderAlias{sec:odd}{Y}{Y_i}
+\ReaderUse{sec:odd}{sec:residue}{\eta}
+\ReaderUse{sec:odd}{sec:residue}{\omega}
+\ReaderUse{sec:odd}{sec:residue}{t_4}
+\ReaderUse{sec:odd}{sec:cm}{\alpha}
+\ReaderUse{sec:odd}{sec:cm}{E_a}
+\ReaderUse{sec:odd}{sec:cm}{\nu_a}
+\ReaderUse{sec:odd}{sec:cm}{A}
+\ReaderUse{sec:odd}{sec:cm}{K}
+\ReaderUse{sec:odd}{sec:cm}{c_{13}}
+\ReaderSymbol{sec:odd}{p}
+  {Odd prime}{Prime integer greater than two}
+  {A prime integer greater than two, with the comparison made at a place above it.}
+  {}
+  {prop:odd-valuations}
+\ReaderSymbol{sec:odd}{v_p}
+  {Normalized valuation}{Additive valuation above $p$}
+  {Normalize by $v_p(p)=1$. A unit has valuation zero.}
+  {}
+  {prop:odd-valuations}
+\ReaderSymbol{sec:odd}{e_j}
+  {Elementary symmetric polynomials}{Forms in six variables}
+  {The elementary symmetric polynomial of degree $j$ in $y_1,\ldots,y_6$, given by the sum of the products over all $j$-element coordinate subsets.}
+  {}
+  {sub:coordinates}
+\ReaderAlias{sec:odd}{e_j}{e_1,e_2,e_3}
+\ReaderSymbol{sec:odd}{S'}
+  {Six-coordinate model}{Projective complete intersection}
+  {The equations $e_1=e_2=e_3=0$ give a model isomorphic to $S$ in characteristic zero.}
+  {}
+  {sub:coordinates}
+\ReaderSymbol{sec:odd}{V}
+  {Coordinate volume}{Five-form}
+  {Eliminate $y_6$ using $e_1=0$ and wedge the first five coordinate differentials.}
+  {}
+  {eq:odd-residue}
+\ReaderSymbol{sec:odd}{E}
+  {Euler field}{Radial vector field}
+  {The field generates scaling on the hyperplane of six coordinates.}
+  {}
+  {eq:odd-residue}
+\ReaderSymbol{sec:odd}{\omega'}
+  {Complete-intersection residue}{Relative two-form}
+  {The relative residue of $\iota_E V/(e_2e_3)$ on $S'$, defined up to the sign of the residue order.}
+  {}
+  {eq:odd-residue}
+\ReaderSymbol{sec:odd}{F}
+  {Cubic equation}{Third power sum}
+  {$F=\sum_i y_i^3$ equals $3e_3$ on the centered hyperplane.}
+  {}
+  {sub:coordinates}
+\ReaderSymbol{sec:odd}{\rho}
+  {Cubic residue}{Four-form}
+  {Take the residue of the Euclidean volume on $H$ divided by $F$.}
+  {}
+  {sub:coordinates}
+\ReaderSymbol{sec:odd}{x}
+  {Local coordinates at a singularity}{Formal parameters}
+  {Formal chart coordinates satisfying $xy=\prod_{j=1}^{m}(z-a_j)$ after a finite extension, with $m=2$ at five and $m=3$ at three.}
+  {}
+  {eq:odd-local}
+\ReaderAlias{sec:odd}{x}{y,z}
+\ReaderSymbol{sec:odd}{a_j}
+  {Local roots}{Elements of the maximal ideal}
+  {The roots of the split monic polynomial in the formal local equation, all in the maximal ideal of the extended valuation ring.}
+  {}
+  {eq:odd-local}
+\ReaderAlias{sec:odd}{a_j}{a_1,a_m}
+\ReaderSymbol{sub:fibres}{u}
+  {Residue unit}{Invertible element of the completed local ring}
+  {The formal unit multiplying $\dd x\wedge\dd z/x$ in the local residue formula after extending the coefficient field.}
+  {}
+  {eq:odd-local}
+\ReaderSymbol{sub:comparison}{u}
+  {Ramification unit}{Invertible element of the starting valuation ring}
+  {The unit in $\xi^2=\pi u$ defining the ramified quadratic extension of the completed field at the starting valuation.}
+  {}
+  {sub:comparison}
+\ReaderSymbol{sec:odd}{L}
+  {Local coefficient field}{Finite extension of $\mathbb Q_p$}
+  {A finite extension of $\mathbb Q_p$ containing the map and local splitting data, chosen large enough for good reduction of both elliptic curves.}
+  {}
+  {sub:comparison}
+\ReaderSymbol{sec:odd}{\lambda}
+  {Legendre parameter}{Local field element}
+  {The normalized branch points are $0,1,\lambda,\infty$.}
+  {}
+  {sub:comparison}
+\ReaderSymbol{sec:odd}{s}
+  {Local differential coordinates}{Lifted field elements}
+  {Lift a separating transcendence basis from the function field of a component of the special fibre.}
+  {}
+  {sub:comparison}
+\ReaderAlias{sec:odd}{s}{t}
+\ReaderSymbol{sec:odd}{\pi}
+  {Uniformizer}{Local field element}
+  {A generator of the maximal ideal of the valuation ring of $L$.}
+  {}
+  {sub:comparison}
+\ReaderSymbol{sec:odd}{\xi}
+  {Ramified generator}{Quadratic extension element}
+  {The extension has a generator with $\xi^2=\pi u$ for a unit $u$.}
+  {}
+  {sub:comparison}
+\ReaderSymbol{sec:odd}{w}
+  {Local quotient}{Valuation field element}
+  {Set $w=(z-a_1)/x$.}
+  {}
+  {sub:comparison}
+\ReaderSymbol{sec:odd}{x'}
+  {Reciprocal chart coordinate}{Integral element}
+  {The integral reciprocal coordinate $x/(z-a_1)$ used when $(z-a_1)/x$ has negative valuation.}
+  {}
+  {sub:comparison}
+\ReaderSymbol{sec:odd}{k}
+  {Remaining exponent}{Integer}
+  {Odd valuations give $R=2^k$. Both signs of $k$ are initially possible.}
+  {}
+  {eq:odd-power-of-two}
+
+% sec:bounds
+\ReaderUse{sec:bounds}{sec:intro}{d}
+\ReaderUse{sec:bounds}{sec:intro}{D}
+\ReaderUse{sec:bounds}{sec:sphere}{U}
+\ReaderUse{sec:bounds}{sec:sphere}{u}
+\ReaderUse{sec:bounds}{sec:sphere}{p_j}
+\ReaderUse{sec:bounds}{sec:sphere}{Q}
+\ReaderSymbol{sec:bounds}{\dd\sigma}
+  {Spherical area element}{Euclidean surface measure}
+  {In $\dd\sigma(v)$, the area measure on the unit two-sphere of directions $v$ in $U\cap\{v_1=0\}$. It is not normalized, so its total mass is $4\pi$.}
+  {}
+  {part:in-caps}
+\ReaderSymbol{sec:bounds}{z}
+  {Geometric series ratio}{Real number in $[0,1]$}
+  {On the unit sphere set $z=1-4Q/5=2p_4-3/10$.}
+  {}
+  {lem:intervals}
+\ReaderSymbol{sec:bounds}{N}
+  {Truncation length}{Positive integer}
+  {Take $N=40$ terms in the expansion of $1/Q$.}
+  {}
+  {lem:intervals}
+\ReaderSymbol{sec:bounds}{\E}
+  {Expectation}{Average under the indicated law}
+  {Expectation over a uniform direction on $S(U)$ for the sphere estimate, or over the indicated standard normal variables in the moment calculation. $\E_v$ averages over the transverse unit direction in a cap.}
+  {}
+  {lem:intervals}
+\ReaderAlias{sec:bounds}{\E}{\E_v}
+\ReaderSymbol{sec:bounds}{X}
+  {Auxiliary normals}{Independent standard normal variables}
+  {A standard normal variable in the definition of $A_k$. The variables $X_1,\ldots,X_5$ used together in the moment calculation are independent standard normals.}
+  {}
+  {part:polynomial}
+\ReaderAlias{sec:bounds}{X}{X_1,X_5,X_i}
+\ReaderSymbol{sec:bounds}{A_k}
+  {Shifted normal moment}{Even polynomial}
+  {The polynomial $A_k(T)=\mathbb E[(X+T)^{4k}]$ for a standard normal $X$ and a nonnegative integer $k$.}
+  {}
+  {part:polynomial}
+\ReaderAlias{sec:bounds}{A_k}{A_{k_i}}
+\ReaderSymbol{sec:bounds}{T}
+  {Formal shift}{Polynomial variable}
+  {Use the same shift in each of the five factors before applying $L$.}
+  {}
+  {part:polynomial}
+\ReaderSymbol{sec:bounds}{L}
+  {Centering functional}{Linear functional on polynomials}
+  {The linear functional killing odd powers and sending $T^{2j}$ to $(2j-1)!!(-1/5)^j$, with $(-1)!!=1$.}
+  {}
+  {part:polynomial}
+\ReaderSymbol{sec:bounds}{M}
+  {Largest squared coordinate}{Real maximum}
+  {$M=\max_i u_i^2$ measures concentration in one coordinate.}
+  {}
+  {part:off-caps}
+\ReaderSymbol{sec:bounds}{r}
+  {Cap radius parameter}{Sine of angular distance}
+  {The sine of the angular distance to the cap center, with $0\le r\le9/20$.}
+  {}
+  {part:in-caps}
+\ReaderSymbol{sec:bounds}{v}
+  {Transverse direction}{Uniform unit vector}
+  {A uniform unit direction in $U\cap\{v_1=0\}$, orthogonal to the chosen cap center.}
+  {}
+  {part:in-caps}
+\ReaderAlias{sec:bounds}{v}{v_i,v_1}
+\ReaderSymbol{sec:bounds}{w}
+  {Regular quartic factor}{Positive scalar}
+  {The positive cap factor in $Q=\tfrac52r^2w$, given by $w=1-(\tfrac7{20}+p_4(v))r^2+\tfrac2{\sqrt5}p_3(v)r\sqrt{1-r^2}$.}
+  {}
+  {part:in-caps}
+\ReaderSymbol{sec:bounds}{\phi}
+  {Cap remainder function}{Function of radius and quartic factor}
+  {$\phi(r,w)=(1-2r^2w)^N/w$ for the cap estimate with $w>0$ and $2r^2w<1$.}
+  {}
+  {part:in-caps}
+\ReaderSymbol{sec:bounds}{c}
+  {Even-part lower bound}{Positive real number}
+  {On a radial interval $[a,b]$ set $c=1-11b^2/10$.}
+  {}
+  {part:in-caps}
+\ReaderSymbol{sec:bounds}{h}
+  {Odd-part bound}{Nonnegative real number}
+  {On a radial interval $[a,b]$ set $h=13b/20$.}
+  {}
+  {part:in-caps}
+\ReaderSymbol{sec:bounds}{q_a}
+  {Eta product parameter}{Positive real number}
+  {$q_a=\exp(-2\pi\sqrt{30}/a)$ for $a=1,2,3,5$.}
+  {}
+  {part:gamma}
+\ReaderSymbol{sec:bounds}{q}
+  {Product argument}{Real number in $(0,1/500)$}
+  {A real parameter in $(0,1/500)$ used for the bound on $\prod_{n\ge1}(1-q^n)$.}
+  {}
+  {part:gamma}
+\ReaderSymbol{sec:bounds}{k}
+  {Remaining exponent}{Integer}
+  {The comparison proves $(d/D)^{24}=2^k$.}
+  {}
+  {eq:odd-power-of-two}
+\ReaderSymbol{sec:bounds}{R}
+  {Scale comparison}{Positive rational number}
+  {The ratio $R=(d/D)^{24}$ is a power of two.}
+  {}
+  {eq:odd-power-of-two}
+\ReaderAlias{sec:bounds}{R}{(d/D)^{24}}
+
+% proof-cor:corner
+\ReaderSymbol{proof-cor:corner}{u}
+  {Scaled squared radii}{Two nonnegative scalars}
+  {$u=3\lVert s\rVert^2$ and $v=3\lVert t\rVert^2$ give $G=u-v$ locally.}
+  {}
+  {cor:corner}
+\ReaderAlias{proof-cor:corner}{u}{v}
+
+% proof-lem:intervals
+\ReaderSymbol{proof-lem:intervals}{k}
+  {Moment index}{Nonnegative integer}
+  {The nonnegative exponent of $p_4$ in the moment calculation. The nonnegative indices $k_1,\ldots,k_5$ sum to $k$.}
+  {}
+  {part:polynomial}
+\ReaderAlias{proof-lem:intervals}{k}{k_i,k_1,k_5}
+
+% Additional notation
+\ReaderSymbol{sec:sphere}{I}
+  {Identity matrix or exponential integral}{Square matrix or positive real number}
+  {In the matrix identities, the identity matrix of the size required by the formula, for example five by five in $A^tA=3I+J$. In the radial integration at the end of the proof, $I=\int_U e^{-Q(u)}\,\dd u=4\pi^2d/\sqrt5$.}
+  {}
+  {prop:spherical-density}
+\ReaderSymbol{sec:sphere}{\nabla_{S(H)}}
+  {Spherical gradient}{Tangent vector}
+  {The gradient for the induced Euclidean metric on $S(H)$. It is the tangent projection of $\nabla_H f$ when applied to $f$.}
+  {}
+  {eq:skewness-coarea}
+\ReaderSymbol{sec:sphere}{\mathcal H^3}
+  {Hausdorff measure}{Three-dimensional measure}
+  {Euclidean three-dimensional Hausdorff measure on the regular part of the spherical zero level. The cone integral uses its four-dimensional counterpart $\mathcal H^4$.}
+  {}
+  {eq:skewness-coarea}
+\ReaderSymbol{sec:sphere}{S^4}
+  {Unit four-sphere}{Sphere}
+  {The unit sphere in $\mathbb R^5$, isometric to $S(H)$, with Euclidean volume $8\pi^2/3$.}
+  {}
+  {eq:skewness-coarea}
+\ReaderSymbol{sec:sphere}{e_i}
+  {Coordinate vector}{Basis vector}
+  {The $i$-th standard basis vector of $\mathbb R^5$ before centering to form $a_i$.}
+  {}
+  {prop:spherical-density}
+\ReaderSymbol{sec:sphere}{\diag}
+  {Diagonal matrix}{Matrix notation}
+  {Place the listed entries on the diagonal and zeros off the diagonal.}
+  {}
+  {prop:spherical-density}
+\ReaderUse{part:why-six}{sec:sphere}{\diag}
+\ReaderUse{sec:residue}{sec:sphere}{\diag}
+\ReaderUse{sec:cycle}{sec:sphere}{\diag}
+\ReaderUse{sub:descent}{sec:sphere}{\diag}
+\ReaderUse{sub:descent}{sec:sphere}{e_i}
+\ReaderSymbol{proof-prop:real-cycle}{\pi}
+  {Central covering map}{Degree-two morphism}
+  {The central fibre projects to $R_0$ as the double cover branched along $p_4=0$.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cycle}{w}
+  {Cover coordinate}{Fibre coordinate}
+  {The coordinate in the total space of $\mathcal O_{\mathbb P^3}(2)$ satisfying $w^2=p_4$ and $p_2=sw$.}
+  {}
+  {prop:real-cycle}
+\ReaderSymbol{sec:cm}{j}
+  {Elliptic invariant}{Modular function}
+  {The elliptic $j$-invariant evaluated on the period ratio $\tau_a$.}
+  {}
+  {sec:cm}
+\ReaderUse{sub:comparison}{sec:cm}{j}

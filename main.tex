@@ -28,6 +28,7 @@
 \DeclareMathOperator{\Gal}{Gal}
 \DeclareMathOperator{\NS}{NS}
 \newcommand{\evidence}[1]{\ignorespaces}
+\input{reader-annotations}
 \title{A K3 Period for the Density of Sample Skewness at Zero}
 \author{Tavis Rudd}
 \date{December 2026}
@@ -38,7 +39,7 @@
 How often do six independent draws from the same normal distribution give a sample with almost no skewness? The sampling law of skewness has been studied since Fisher's work in 1930. For six observations the density of unadjusted skewness has a corner at zero. We prove that its height is $0.68910\ldots$ and evaluate it exactly in terms of Gamma values at fractions with denominator 120. This gives a local benchmark for approximations to the sampling law. We identify a cycle on a K3 surface and compare its period with elliptic periods. This comparison leaves a discrete ambiguity in the scale, which a certified interval resolves.
 \end{abstract}
 
-\section{The central ordinate}\label{sec:intro}
+\section{The central ordinate}\label{sec:intro}\ReaderFocus{thm:central-density}
 
 Fisher in 1930 and McKay in 1933 obtained the sampling densities of
 skewness for three and four normal observations, respectively
@@ -60,7 +61,7 @@ is close to zero. For a small tolerance $h>0$, that probability is
 \]
 We evaluate $d$, the height of the density at its center.
 
-\begin{theorem}\label{thm:central-density}
+\begin{theorem}[Central density]\label{thm:central-density}
 The signed statistic $G$ has a continuous density in a neighborhood of zero.
 For the Kronecker character $\chi(a)=\bigl(\frac{-120}{a}\bigr)$ put
 \[
@@ -70,7 +71,7 @@ with the positive fourth root. Then
 \[
  d=f_G(0)=D=0.68910\ldots\, .
 \]
-\end{theorem}
+\end{theorem}\uses{prop:spherical-density, eq:odd-power-of-two, lem:intervals}\ReaderPlate{1}\ReaderInteractive{window}
 
 For example, the leading term for a tolerance of $0.01$ is about
 $1.38\%$. The density has a corner at zero. In fact
@@ -78,7 +79,7 @@ $f_G(x)=d-5|x|/12+O(x^2)$ (Corollary~\ref{cor:corner}).
 The slope measures how quickly the density falls away on either side.
 It leaves the height $d$ undetermined.
 
-\paragraph{The small-sample problem.}
+\paragraph{The small-sample problem.}\label{part:small-sample}
 Setting the argument to zero in Geary's recurrence
 \cite[\S4, (6)]{NHO} still requires the five-observation density
 at a range of arguments. We instead integrate directly over samples
@@ -92,7 +93,7 @@ by a Fourier cosine series. Even when a smooth approximation gives an
 accurate height, it cannot reproduce both one-sided slopes at zero.
 Our evaluation is local to that point.
 
-\paragraph{Why six?}
+\paragraph{Why six?}\label{part:why-six}
 The sample $(-1,-1,-1,1,1,1)$ explains one difficulty with this question.
 At that configuration the numerator vanishes and so does its first variation
 among centered samples. Thus zero is a critical value. After dividing the

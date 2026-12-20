@@ -1,4 +1,4 @@
-\section{The spherical density and the Segre cubic}\label{sec:sphere}
+\section{The spherical density and the Segre cubic}\label{sec:sphere}\ReaderFocus{prop:spherical-density}
 
 Let $H=\{y\in\R^6:\sum_i y_i=0\}$, let $S(H)$ be its unit sphere, and put
 $f(y)=\sum_i y_i^3$. Centering the six observations gives an isotropic Gaussian
@@ -7,7 +7,7 @@ Write $Z=\{f=0\}\subset H$ and $L=Z\cap S(H)$, with $Z_{\mathrm{reg}}$ and
 $L_{\mathrm{reg}}$ denoting their regular loci. The projectivization of $Z$ is
 the Segre cubic.
 
-\begin{proposition}\label{prop:spherical-density}
+\begin{proposition}[Spherical density formula]\label{prop:spherical-density}
 Put $U=\{u\in\R^5:\sum_i u_i=0\}$, $p_j=\sum_i u_i^j$, and
 \[
  Q(u)=-\frac52\left(p_4-\frac{13}{20}p_2^2\right).
@@ -17,7 +17,7 @@ measure $\dd\sigma$ on the unit sphere $S(U)$, its value at zero is
 \begin{equation}\label{eq:spherical-density}
  d=\frac{\sqrt5}{16\pi^2}\int_{S(U)}\frac{\dd\sigma}{Q(u)}.
 \end{equation}
-\end{proposition}
+\end{proposition}\ReaderCites{real-dolgachev-segre}\ReaderPlate{2}\ReaderInteractive{quartic}
 
 \begin{proof}
 On $L$ the radial derivative of $f$ vanishes. Thus criticality there is
@@ -28,7 +28,7 @@ two mean-zero triples on the positive and negative coordinates. The
 Hessian of $f$ has signature $(2,2)$ on this space, since the ambient
 Hessian is $6\diag(y_i)$ and $\nabla_H f=0$ there.
 
-The Morse lemma gives local coordinates $(s,t)\in\R^2\times\R^2$ in which
+\ReaderScope{par:sphere-morse}{Local density in Morse coordinates}The Morse lemma gives local coordinates $(s,t)\in\R^2\times\R^2$ in which
 $f=|s|^2-|t|^2$. Multiply spherical volume by a smooth cutoff supported
 in the chart. In squared radii $a=|s|^2$ and $b=|t|^2$, angular integration
 gives a bounded continuous weight $w(a,b)\,\dd a\,\dd b$ on the closed
@@ -37,7 +37,7 @@ $\int_{\max(0,-x)}^\infty w(x+b,b)\,\dd b$, which is continuous by dominated
 convergence. At $x=0$, the same change of variables on $a=b>0$ gives the
 coarea integral on the regular part of the level. The remaining spherical
 volume, after using cutoffs equal to one near the critical points, is
-supported on submersion charts near the zero level. Hence, with
+supported on submersion charts near the zero level\ReaderScopeEnd. Hence, with
 $\mathrm{vol}(S^4)=8\pi^2/3$, coarea and the scaling of $G$ give
 \begin{equation}\label{eq:skewness-coarea}
  \int_{L_{\mathrm{reg}}}
@@ -157,9 +157,9 @@ nonnegative integrands by Tonelli's theorem. This proves
 \eqref{eq:spherical-density}.
 \end{proof}
 
-\begin{corollary}\label{cor:corner}
+\begin{corollary}[Corner at zero]\label{cor:corner}
 Near zero, $f_G(x)=d-\tfrac5{12}|x|+O(x^2)$.
-\end{corollary}
+\end{corollary}\uses{prop:spherical-density}\ReaderPlate{1}\ReaderInteractive{nodes}
 
 \begin{proof}
 Return to one of the twenty critical points and use $G$ itself in the
@@ -182,7 +182,7 @@ part is smooth. Summing over the twenty points gives a jump of $-5/6$,
 and the density is even.
 \end{proof}
 
-\section{The absolute residue period}\label{sec:residue}
+\section{The absolute residue period}\label{sec:residue}\ReaderFocus{prop:absolute-residue}
 
 Use the Euclidean volume form $\mathrm{vol}_U$ with orientation given by
 $(e_1-e_5,\ldots,e_4-e_5)$. Its coefficient in this frame is $\sqrt5$.
@@ -190,12 +190,12 @@ Let $\Omega=\iota_{\mathrm{Euler}}\mathrm{vol}_U$ on $U_{\C}$. The
 horizontal form $\eta=\Omega/Q$ has degree zero and descends to a rational
 three-form on $\Pj(U_{\C})$.
 
-\begin{proposition}\label{prop:absolute-residue}
+\begin{proposition}[Absolute residue period]\label{prop:absolute-residue}
 Blow up the five points $[a_i]$ in $\Pj(U_{\C})$ to obtain $B$, and let
 $S$ be the strict transform of $Q=0$. Then $S$ is a smooth K3 surface,
 $B(\R)$ is disjoint from $S$, and the pullback of $\eta$ has divisor $-S$.
 The residue $\omega=\Res_S\eta$ is a nowhere vanishing algebraic two-form.
-\end{proposition}
+\end{proposition}\uses{prop:spherical-density}\ReaderCites{Hashimoto}\ReaderPlate{3}\ReaderInteractive{resolve}
 
 \begin{proof}
 By \eqref{eq:quartic-sum-of-squares} the real projective zeros are exactly

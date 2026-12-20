@@ -1,4 +1,4 @@
-\section{Isolating one power of two}\label{sec:bounds}
+\section{Isolating one power of two}\label{sec:bounds}\ReaderFocus{lem:intervals}
 
 We have two expressions to estimate independently. The sphere integral for
 $d$ has an integrable singularity in each of ten directions. We keep the
@@ -6,7 +6,7 @@ first forty terms of a geometric series and bound the rest in caps about
 those directions. For $D$ the rapidly convergent product for the Dedekind
 eta function suffices.
 
-\begin{lemma}\label{lem:intervals}\evidence{central-intervals}
+\begin{lemma}[Certified density intervals]\label{lem:intervals}\evidence{central-intervals}
 The following bounds hold.
 \[
  \begin{aligned}
@@ -15,7 +15,7 @@ The following bounds hold.
  0.951&<(d/D)^{24}<1.068 .
  \end{aligned}
 \]
-\end{lemma}
+\end{lemma}\uses{prop:spherical-density, sec:cm}\ReaderPlate{6}\ReaderInteractive{bounds}
 
 \begin{proof}
 On the unit sphere of the centered space $U\subset\R^5$, set
@@ -26,7 +26,7 @@ Except at the zeros of $Q$,
  d=\frac{\sqrt5}{8}\E(1/Q).
 \]
 
-\paragraph{Polynomial part.}
+\paragraph{Polynomial part.}\label{part:polynomial}
 For a standard normal $X$ expand
 \[
  A_k(T)=\E(X+T)^{4k}
@@ -47,7 +47,7 @@ of the orthogonal projection onto $U$. Separating its radius gives
 Indeed the denominator is the $4k$-th radial moment in dimension four.
 Binomial expansion now gives the moments of $z$.
 
-\paragraph{Off the caps.}
+\paragraph{Off the caps.}\label{part:off-caps}
 Take caps of angular radius $\arcsin(9/20)$ about the ten zeros on the
 sphere. They are disjoint since the largest inner product between distinct
 centers is $1/4$. Off them, $M=\max_i u_i^2\le(4/5)(1-(9/20)^2)=319/500$.
@@ -55,7 +55,7 @@ For $M\le1/2$ use $p_4\le M$, and otherwise use
 $p_4\le M^2+(1-M)^2$. In either case $Q\ge1/4$, so the contribution to
 the mean of the remainder lies between zero and $4(4/5)^N$.
 
-\paragraph{In the caps.}
+\paragraph{In the caps.}\label{part:in-caps}
 In one cap write $u=\sqrt{1-r^2}(4,-1,-1,-1,-1)/\sqrt{20}+rv$,
 where $v$ is uniform on the unit sphere in $U\cap\{v_1=0\}$.
 Expansion gives
@@ -87,7 +87,7 @@ makes the pair average increase with the separation about its center.
 Finally $1/\sqrt{1-r^2}\le1+b^2$ here. We sum the two bounds on the
 900 intervals $[j/2000,(j+1)/2000]$ for $0\le j<900$.
 
-\paragraph{Gamma value.}
+\paragraph{Gamma value.}\label{part:gamma}
 By the Chowla--Selberg formula of Section~\ref{sec:cm}, with
 $q_a=\exp(-2\pi\sqrt{30}/a)$,
 \[
@@ -101,7 +101,7 @@ $1-q/(1-q)$ and $1-q$. To enclose $e^{-x}$ for $0<x<40$, invert the
 Taylor sum for $e^x$ through degree 120, bounding its remainder by the
 last term times $x/(121-x)$. This follows by a geometric majorant.
 
-\paragraph{Finite arithmetic.}
+\paragraph{Finite arithmetic.}\label{part:arithmetic}
 We use $3.14159265<\pi<3.14159266$ (for example by the alternating
 series in Machin's formula), integer square roots and outward rounding
 to multiples of $10^{-10}$. The rational computation in

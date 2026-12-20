@@ -1,4 +1,4 @@
-\section{The real cycle in the transcendental lattice}\label{sec:cycle}
+\section{The real cycle in the transcendental lattice}\label{sec:cycle}\ReaderFocus{prop:real-cycle}
 
 Identify homology and cohomology in degree two by Poincar\'e duality.
 Write \(T(S)=\NS(S)^\perp\) in \(H^2(S,\Z)\) and let \(\operatorname{pr}_T\)
@@ -9,14 +9,14 @@ This is the fibre \(t_4=(20:-13)\) of Hashimoto's pencil.  By
 \(S\) has transcendental lattice \(\diag(6,20)\).  Let \(e_6,e_{20}\)
 be an orthogonal basis indexed by the squares of its vectors.
 
-\begin{proposition}\label{prop:real-cycle}
+\begin{proposition}[Real cycle class]\label{prop:real-cycle}
 The tube class of Section~\ref{sec:residue} satisfies
 \[
   \operatorname{pr}_T\beta=\pm\tfrac12 e_6,\qquad
   d=\frac{\sqrt5}{8\pi}\left|\int_{e_6}\omega\right|.
 \]
 Complex conjugation negates \(e_6\) and fixes \(e_{20}\).
-\end{proposition}
+\end{proposition}\uses{sec:residue, eq:absolute-real-period, eq:quartic-sum-of-squares, prop:spherical-density}\ReaderCites{Hashimoto}\ReaderPlate{4}\ReaderInteractive{lattice}
 
 We compute the square of the projection by moving the quartic between
 two singular fibres.  At the double quadric the real locus of the ambient
@@ -184,7 +184,7 @@ The formula for \(d\) now follows from Section~\ref{sec:residue}, since
 in \(T(S)_{\C}\), giving the other axis eigenvalue \(+1\).
 \end{proof}
 
-\section{Complex multiplication and the differential scale}\label{sec:cm}
+\section{Complex multiplication and the differential scale}\label{sec:cm}\ReaderFocus{prop:cm-scale}
 
 Put \(\alpha=d/P^{1/4}\).  The lattice determines a product of two
 elliptic curves with complex multiplication.  A second decomposition
@@ -214,7 +214,7 @@ Since \(j(\tau_a)\) is algebraic by complex multiplication, both
 invariants are algebraic.  We take the model
 \(y^2=4x^3-g_2x-g_3\) with \(\nu_a=\dd x/y\).
 
-\subsection*{Two products and one Kummer surface}
+\subsection*{Two products and one Kummer surface}\label{sub:products}\uses{prop:real-cycle}\ReaderCites{cyc-SM, cyc-SI, cyc-fields, cyc-sandwich}
 
 Choose the orientation of the basis of \(T(S)\) given by the period.
 Its Gram matrix corresponds to the binary form \([3,0,10]\).
@@ -259,13 +259,13 @@ resolutions, which leave holomorphic two-forms unchanged.  Define
  (a,b)=(1,3),(2,5).
 \end{equation}
 
-\begin{proposition}\label{prop:cm-scale}
+\begin{proposition}[CM differential scale]\label{prop:cm-scale}
 The density and the two differential comparisons satisfy
 \begin{equation}\label{eq:cm-scale}
  d=\alpha P^{1/4},\qquad
  \alpha^2=\frac{|c_{13}c_{25}|}{128}.
 \end{equation}
-\end{proposition}
+\end{proposition}\uses{prop:real-cycle, sub:products, eq:cm-differentials}\ReaderCites{cyc-CS, cyc-Roy}\ReaderPlate{5}\ReaderInteractive{primes}
 
 \begin{proof}
 Set \(N=\int_S\omega\wedge\bar\omega\) and \(z_j=\int_{e_j}\omega\)
@@ -305,20 +305,20 @@ Since \(\prod_a y_a=30\), taking positive square roots gives
 Substitution gives \eqref{eq:cm-scale}.
 \end{proof}
 
-\subsection*{Galois descent}
+\subsection*{Galois descent}\label{sub:descent}
 
 We compare the possible choices of degree-two maps on each fixed
 product.  Ramification of \(2\) limits the ambiguity to a sign.
 Ramification of \(3\) singles out the pairing of the four elliptic
 curves under Galois conjugation.
 
-\begin{proposition}\label{prop:cm-descent}
+\begin{proposition}[Descent of the differential scale]\label{prop:cm-descent}
 Galois conjugation permutes \(c_{13}^{12},c_{25}^{12}\).  In particular
 \begin{equation}\label{eq:cm-rational-power}
  (c_{13}c_{25})^{12}\in\Q^*,\qquad
  \alpha^{24}=128^{-12}\left|(c_{13}c_{25})^{12}\right|\in\Q_{>0}.
 \end{equation}
-\end{proposition}
+\end{proposition}\uses{sub:products, eq:cm-differentials, eq:cm-scale, sec:residue}\ReaderPlate{5}\ReaderInteractive{primes}
 
 \begin{proof}
 For \(A=A_{ab}\) and \(g=g_{ab}\) the comparison
