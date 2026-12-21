@@ -1,0 +1,74 @@
+{
+ "context": "[Fisher in 1930](source:fisher) and [McKay in 1933](source:mckay) obtained the sampling densities of skewness for three and four normal observations. [Geary's recurrence](source:geary) expresses the density for each larger sample as an integral of the one before. This paper evaluates the density for six observations exactly at its center, through a period of a [K3 surface](term:k3-surface).",
+ "figure": {
+  "title": "What the theorem measures",
+  "text": "The density of the skewness \\(G\\) has a corner at zero, and the theorem gives its height \\(d\\). The shaded band is the probability that \\(|G|<h\\), to first order. Move the slider to change \\(h\\)."
+ },
+ "results": [
+  "thm:central-density",
+  "cor:corner"
+ ],
+ "guides": [
+  {
+   "pdf": "visual_proof/skewness_visual_proof.pdf",
+   "text": "Visual companion"
+  }
+ ],
+ "matters": [
+  "Skewness is a classical test for normality, and for small samples its law is usually approximated or tabulated. This paper gives an exact value to test those approximations against, along with [both slopes](result:cor:corner). A smooth curve can match the height at zero, but never the corner.",
+  "The height \\(d\\) is already at work in [a companion paper](https://tavisrudd.github.io/math-papers-summary/paper/skewness-distribution/). There the density for six observations, continued past its singular points, acquires an imaginary part at zero of size \\(\\sqrt{5/6}\\,d\\). One number fixes a whole lattice of periods.",
+  "The same geometry turns up far from statistics. In a [network of coupled oscillators](https://tavisrudd.github.io/math-papers-summary/paper/kuramoto-split-square-barrier/), the cheapest paths to synchrony must approach one of four mountain passes. These are four of the ten nodes of the cubic of samples with zero skewness."
+ ],
+ "related": [
+  {
+   "paper": "skewness-k3-five",
+   "relation": "The same question for five observations."
+  },
+  {
+   "paper": "skewness-distribution",
+   "relation": "The whole density, for every sample size."
+  }
+ ],
+ "sources": {
+  "fisher": {
+   "url": "https://doi.org/10.1098/rspa.1930.0185",
+   "title": "The Moments of the Distribution for Normal Samples of Measures of Departure from Normality",
+   "citation": "R. A. Fisher, Proceedings of the Royal Society of London A 130 (1930), 16–28",
+   "text": "Fisher finds exact moments for normal samples, and the density of skewness for three observations."
+  },
+  "mckay": {
+   "url": "https://archive.org/details/sim_biometrika_1933-05_25_part-i-ii/page/204/mode/1up",
+   "title": "The Distribution of √β₁ in Samples of Four from a Normal Universe",
+   "citation": "A. T. McKay, Biometrika 25 (1933), 204–210",
+   "text": "For four observations the density is finite at its two ends and infinite at zero. For six it is finite at zero, with a corner."
+  },
+  "geary": {
+   "url": "https://doi.org/10.1093/biomet/34.1-2.68",
+   "title": "The Frequency Distribution of √b₁ for Samples of All Sizes Drawn at Random from a Normal Population",
+   "citation": "R. C. Geary, Biometrika 34 (1947), 68–97",
+   "text": "An integral carries the density from each sample size to the next. For six observations Geary computed the height at zero as 0.6889, reading values from a drawing of the curve for five, and fitted a curve with zero slope there."
+  }
+ },
+ "terms": {
+  "k3-surface": {
+   "title": "K3 surface",
+   "text": "A K3 surface is a two-dimensional relative of an elliptic curve. A smooth plane curve of degree three is an elliptic curve, and a smooth surface of degree four in projective space is the standard example of a K3 surface. Each carries a differential form with no zeros and no poles, unique up to a constant factor. Integrals of that form over closed cycles are called periods. The density at zero is, up to a known factor, such a period.",
+   "pictures": [
+    {
+     "image": "terms/k3-surface.webp",
+     "alt": "A smooth surface whose open funnels, cut off by a ball, spread in all directions from a connected centre with several holes",
+     "caption": "A standard picture: the real points of a smooth quartic near a Kummer surface, cut off by a ball."
+    },
+    {
+     "image": "terms/k3-paper.webp",
+     "alt": "A closed surface with four rounded lobes that point to the corners of a tetrahedron",
+     "caption": "The quartic of this paper, in the slice \\(u_2=\\overline{u_1},\\ u_4=\\overline{u_3}\\). Its lobes meet around one of the five nodes. If all coordinates are real, only the nodes appear. Resolving them gives the K3 surface."
+    }
+   ],
+   "more": {
+    "text": "K3 surfaces on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/K3_surface"
+   }
+  }
+ }
+}

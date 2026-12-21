@@ -1,5 +1,5 @@
 {
-  "content_sha256": "330b53515cad151ada79533c076800507fe2c31839852bd2b88658c0854ae3a0",
+  "content_sha256": "31a56ad3dfc32a2d63e085da92268998a1716a380034bc29feaf66eeea665d9c",
   "excluded_path_count": 3,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -48,11 +48,11 @@
       "source_blob": "83e250e3c85053badc6b91a4338f36e0192fc371"
     },
     {
-      "bytes": 497,
+      "bytes": 419,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "78ed564e97eba9a2b463207226e72a8e074efdcf4e11022d884431966a553f4a",
+      "sha256": "acb00ace4305b817e9ecf1f84deff924873a4370ba2f72541b4f141ba03f91f7",
       "source_blob": null
     },
     {
@@ -191,6 +191,15 @@
       "source_blob": "d431cd86842dad48ad9fd642e098fd0cf78c258a"
     },
     {
+      "bytes": 4693,
+      "mode": "100644",
+      "path": "overview.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "90b1f41f4399478e52b7866611857830d7b79f3208accd4e6551e3b33be9a393",
+      "source_blob": "0755890c5a546e24a5042e25336bfb62d6510815"
+    },
+    {
       "bytes": 1755,
       "mode": "100644",
       "path": "reader-annotations.tex",
@@ -216,6 +225,42 @@
       "role": "manuscript-source",
       "sha256": "a28eb5d572af216340dd5d0c79a16667f5d4da1b1c8cceb7827984f99907aba3",
       "source_blob": "b74aea556230c1c7c4a3b1ddfedd2c82764660d0"
+    },
+    {
+      "bytes": 624,
+      "mode": "100644",
+      "path": "release-history.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "09d324efd5d9198f2609ba932d49db4fc2d181212f80c5edb81d8f72b1fdf3b6",
+      "source_blob": "4d770f463983ade76746b8bbb3c952d0f9d70658"
+    },
+    {
+      "bytes": 5640,
+      "mode": "100644",
+      "path": "terms/k3-paper.webp",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f08722ee3e644fb0086853b64ff558f3453ceb8de49007750552befc16f8abfb",
+      "source_blob": "7236f23848f98ff1460ca1561b0f4743a6d51701"
+    },
+    {
+      "bytes": 5512,
+      "mode": "100644",
+      "path": "terms/k3-surface.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "08eca72426f149b81656332d9d45fce8cdf1a72b04074e8ba4355ea70360d393",
+      "source_blob": "3fbaaa69a2acaf41ae5920bba13f2dce66539110"
+    },
+    {
+      "bytes": 10952,
+      "mode": "100644",
+      "path": "terms/k3-surface.webp",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "3cb37c79df62f5aa14323cd85fa3323bfccb7c7fd03cc26f21d1349b164b4696",
+      "source_blob": "28f8c31c26e8e4d186c3f7c129dd4b13c5d08d73"
     },
     {
       "bytes": 2201,
