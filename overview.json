@@ -1,12 +1,18 @@
 {
- "context": "[Fisher in 1930](source:fisher) and [McKay in 1933](source:mckay) obtained the sampling densities of skewness for three and four normal observations. [Geary's recurrence](source:geary) expresses the density for each larger sample as an integral of the one before. This paper evaluates the density for six observations exactly at its center, through a period of a [K3 surface](term:k3-surface).",
+ "context": "[Fisher in 1930](source:fisher) and [McKay in 1933](source:mckay) obtained the sampling densities of skewness for three and four normal observations. [Geary's recurrence](source:geary) expresses the density for each larger sample as an integral of the one before. This paper proves that for six observations the density has a corner at zero. Its height is \\(0.68910\\ldots\\), with slopes \\(5/12\\) and \\(-5/12\\) on the two sides, and the height is found exactly as a period of a [K3 surface](term:k3-surface). A [companion paper](https://tavisrudd.github.io/math-papers-summary/paper/skewness-k3-five/) finds the height for five observations, also through a K3 surface.",
  "figure": {
   "title": "What the theorem measures",
-  "text": "The density of the skewness \\(G\\) has a corner at zero, and the theorem gives its height \\(d\\). The shaded band is the probability that \\(|G|<h\\), to first order. Move the slider to change \\(h\\)."
+  "text": "How often is the skewness of six observations within \\(h\\) of zero? The height \\(d\\) gives a first answer and the corner corrects it: \\(\\Pr(|G|<h)=2dh-\\tfrac{5}{12}h^2+O(h^3)\\). Move the slider to see what the corner costs."
  },
  "results": [
-  "thm:central-density",
-  "cor:corner"
+  [
+   "thm:central-density",
+   "The height at zero, in exact form."
+  ],
+  [
+   "cor:corner",
+   "The slopes on its two sides."
+  ]
  ],
  "guides": [
   {
@@ -15,7 +21,9 @@
   }
  ],
  "matters": [
-  "Skewness is a classical test for normality, and for small samples its law is usually approximated or tabulated. This paper gives an exact value to test those approximations against, along with [both slopes](result:cor:corner). A smooth curve can match the height at zero, but never the corner.",
+  "Skewness is a classical test for normality, and for small samples its law is usually approximated or tabulated. This paper gives an exact value to test those approximations against, along with [both slopes](result:cor:corner). A smooth curve can match the height at zero, but never the corner."
+ ],
+ "elsewhere": [
   "The height \\(d\\) is already at work in [a companion paper](https://tavisrudd.github.io/math-papers-summary/paper/skewness-distribution/). There the density for six observations, continued past its singular points, acquires an imaginary part at zero of size \\(\\sqrt{5/6}\\,d\\). One number fixes a whole lattice of periods.",
   "The same geometry turns up far from statistics. In a [network of coupled oscillators](https://tavisrudd.github.io/math-papers-summary/paper/kuramoto-split-square-barrier/), the cheapest paths to synchrony must approach one of four mountain passes. These are four of the ten nodes of the cubic of samples with zero skewness."
  ],
@@ -57,17 +65,28 @@
     {
      "image": "terms/k3-surface.webp",
      "alt": "A smooth surface whose open funnels, cut off by a ball, spread in all directions from a connected centre with several holes",
-     "caption": "A standard picture: the real points of a smooth quartic near a Kummer surface, cut off by a ball."
+     "caption": "The real points of a smooth quartic near a Kummer surface, cut off by a ball.",
+     "title": "A smooth example"
     },
     {
      "image": "terms/k3-paper.webp",
      "alt": "A closed surface with four rounded lobes that point to the corners of a tetrahedron",
-     "caption": "The quartic of this paper, in the slice \\(u_2=\\overline{u_1},\\ u_4=\\overline{u_3}\\). Its lobes meet around one of the five nodes. If all coordinates are real, only the nodes appear. Resolving them gives the K3 surface."
+     "caption": "The surface \\(Q=0\\) in the slice \\(u_2=\\overline{u_1}\\) and \\(u_4=\\overline{u_3}\\). Its lobes meet around one of the five nodes. If all coordinates are real, only the nodes appear.",
+     "title": "The quartic of this paper",
+     "mark": {
+      "x": 44.5,
+      "y": 56.5,
+      "text": "node"
+     }
     }
    ],
    "more": {
     "text": "K3 surfaces on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/K3_surface"
+   },
+   "section": {
+    "title": "From six observations to a K3 surface",
+    "text": "Subtract the mean from six observations and scale them to length one. Each sample becomes a point on a sphere of dimension four, and normal samples cover that sphere evenly. Zero skewness means that the six cubes add up to zero, so the samples with zero skewness form a cubic. The paper describes this cubic by quadratic formulas in five coordinates \\(u\\) that sum to zero. The height then becomes [an integral over a sphere](result:prop:spherical-density), \\(d=\\tfrac{\\sqrt5}{16\\pi^2}\\int\\tfrac{d\\sigma}{Q(u)}\\), with a polynomial \\(Q\\) of degree four in the denominator. The surface \\(Q=0\\) has five nodes. [Resolving them](result:prop:absolute-residue) gives a K3 surface, and the integral becomes one of its periods."
    }
   }
  }
