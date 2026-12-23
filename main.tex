@@ -36,7 +36,7 @@
 \maketitle
 
 \begin{abstract}
-How often do six independent draws from the same normal distribution give a sample with almost no skewness? The sampling law of skewness has been studied since Fisher's work in 1930. For six observations the density of unadjusted skewness has a corner at zero. We prove that its height is $0.68910\ldots$ and evaluate it exactly in terms of Gamma values at fractions with denominator 120. This gives a local benchmark for approximations to the sampling law. We identify a cycle on a K3 surface and compare its period with elliptic periods. This comparison leaves a discrete ambiguity in the scale, which a certified interval resolves.
+How often do six independent draws from the same normal distribution give a sample with almost no skewness? The sampling law of skewness has been studied since Fisher's work in 1930. For six observations the density of unadjusted skewness has a corner at zero. We prove that its height is $0.68910\ldots$ and evaluate it exactly in terms of Gamma values at fractions with denominator 120. This gives a local benchmark for approximations to the sampling law. We identify a cycle on a K3 surface and compare its period with elliptic periods. This comparison leaves a discrete ambiguity in the scale, which a certified interval resolves. As a consequence, the central density is transcendental and algebraically independent of $\pi$; assuming the Hodge-cocharacter degree theorem for effective Kontsevich--Zagier periods, its minimal $\pi$-clearing exponent is one.
 \end{abstract}
 
 \section{The central ordinate}\label{sec:intro}\ReaderFocus{thm:central-density}
@@ -149,6 +149,19 @@ density functions in sampling distributions based on Fourier cosine series},
 \bibitem{Hashimoto}
 K.~Hashimoto, \emph{Period map of a certain K3 family with an
 $S_5$-action}, \href{https://arxiv.org/abs/0904.0072v1}{arXiv:0904.0072v1} (2009).
+\bibitem{Chudnovsky}
+G.~V.~Chudnovsky,
+\emph{Contributions to the Theory of Transcendental Numbers},
+Math. Surveys Monogr. \textbf{19}, Amer. Math. Soc., Providence, RI, 1984.
+\bibitem{KZ}
+M.~Kontsevich and D.~Zagier,
+\emph{Periods}, in \emph{Mathematics Unlimited---2001 and Beyond},
+Springer, Berlin, 2001, 771--808.
+\bibitem{OAIrepo}
+OpenAI,
+\href{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1}{\emph{OpenAI Mathematics Repository}},
+Lean~4 library (\texttt{OAI.NumberTheory.Transcendence.KZ.Degree.result}),
+commit \texttt{0a7d702b}, December 2026.
 \input{real-refs}
 \input{cycle-refs}
 \input{odd-refs}

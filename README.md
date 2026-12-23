@@ -8,7 +8,7 @@ Tavis Rudd · December 2026
 
 **How often do six independent draws from the same normal distribution give a sample with almost no skewness?**
 
-The sampling law of skewness has been studied since Fisher's work in 1930. For six observations the density of unadjusted skewness has a corner at zero. We prove that its height is 0.68910… and evaluate it exactly in terms of Gamma values at fractions with denominator 120. This gives a local benchmark for approximations to the sampling law. We identify a cycle on a K3 surface and compare its period with elliptic periods. This comparison leaves a discrete ambiguity in the scale, which a certified interval resolves.
+The sampling law of skewness has been studied since Fisher's work in 1930. For six observations the density of unadjusted skewness has a corner at zero. We prove that its height is 0.68910… and evaluate it exactly in terms of Gamma values at fractions with denominator 120. This gives a local benchmark for approximations to the sampling law. We identify a cycle on a K3 surface and compare its period with elliptic periods. This comparison leaves a discrete ambiguity in the scale, which a certified interval resolves. As a consequence, the central density is transcendental and algebraically independent of π; assuming the Hodge-cocharacter degree theorem for effective Kontsevich–Zagier periods, its minimal π-clearing exponent is one.
 
 ## Visual companion
 
